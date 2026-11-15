@@ -1,0 +1,13 @@
+{
+  "page_title": "Anyè Resous Kominotè",
+  "page_subtitle": "Jwenn pwen aksè manje verifye, asistans lojman, èd legal, ak rezo sante nan zòn Malden.",
+  "search_placeholder": "Chèche resous pa non, mo kle, oswa kalite sipò...",
+  "all_categories_label": "Tout Gwoup Resous yo",
+  "no_results": "Pa gen resous ki matche ak kritè rechèch ou yo. Tanpri mete ajou filtè w yo oswa eseye yon lòt mo kle.",
+  "categories": {
+    "food": "Aksè Manje ak gadmanje",
+    "housing": "Lojman & Estabilite sèvis piblik",
+    "legal": "Èd Legal ak Defans",
+    "health": "Swen Sante ak Sipò pou Kriz"
+  }
+}

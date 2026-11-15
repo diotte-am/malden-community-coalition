@@ -21,7 +21,8 @@
   "contact_labels": {
     "poc": "Ponto de contato",
     "phone": "Telefone",
-    "email": "E-mail"
+    "email": "E-mail",
+    "website": "Site"
   },
   "fallbacks": {
     "no_description": "Nenhuma descrição disponível."

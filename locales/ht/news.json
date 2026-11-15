@@ -1,0 +1,16 @@
+{
+  "page_title": "Anons Kominote",
+  "page_subtitle": "Rete enfòme sou dènye mizajou, chanjman resous lokal yo, ak aksyon katye nan Malden.",
+  "search_placeholder": "Chèche anons...",
+  "filters": {
+    "all_types": "Tout Mizajou",
+    "events_only": "Evènman sèlman",
+    "news_only": "Nouvèl jeneral"
+  },
+  "no_results": "Pa gen anons ki koresponn ak filtè rechèch ou ye kounye a.",
+  "cards": {
+    "event_pill": "Evènman",
+    "share_btn": "Pataje",
+    "share_copied": "Lyen kopye!"
+  }
+}

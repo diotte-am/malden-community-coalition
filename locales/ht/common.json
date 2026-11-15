@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "resources": "Resous",
+    "videos": "Videyo",
+    "news": "Nouvèl",
+    "staff": "Anplwaye",
+    "contact": "Kontakte",
+    "language_label": "Lang:"
+  },
+  "buttons": {
+    "search": "Rechèch",
+    "submit": "Soumèt mesaj",
+    "open_form": "Louvri Fòm Kontak",
+    "see_more": "Gade plis",
+    "visit_website": "Vizite sit entènèt"
+  },
+  "footer": {
+    "rights_reserved": "Tout dwa rezève.",
+    "coalition_name": "Kowalisyon Kominote Malden"
+  },
+  "contact_labels": {
+    "poc": "Pwen kontak",
+    "phone": "Telefòn",
+    "email": "Imèl",
+    "website": "Sit entènèt"
+  },
+  "fallbacks": {
+    "no_description": "Pa gen deskripsyon ki disponib."
+  }
+}

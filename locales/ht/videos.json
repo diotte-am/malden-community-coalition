@@ -1,0 +1,13 @@
+{
+  "page_title": "Galeri videyo",
+  "page_subtitle": "Eksplore achiv nou yo nan diskisyon kominotè, atelye edikasyon, ak fowòm piblik.",
+  "search_placeholder": "Chèche videyo pa tit oswa deskripsyon...",
+  "no_results": "Pa jwenn okenn videyo ki matche ak kritè filtre ou ye kounye a.",
+  "labels": {
+    "all_categories": "Tout Kategori",
+    "sort_newest": "Dernye Premye",
+    "sort_oldest": "Pi Gran Premye",
+    "showing_tags": "Montre videyo ki make ak",
+    "clear_filter": "Klè Filtè Tag"
+  }
+}
