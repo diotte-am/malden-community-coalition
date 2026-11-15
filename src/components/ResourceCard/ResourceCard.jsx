@@ -16,6 +16,22 @@ export default function ResourceCard({ resource, descKey }) {
     ));
   };
 
+  // Safely normalize website data whether it's an array, a comma-separated string, or a single string
+  const rawWebsites = Array.isArray(resource.website)
+    ? resource.website
+    : typeof resource.website === 'string' && resource.website.trim() !== ''
+    ? resource.website.split(',').map((w) => w.trim()).filter(Boolean)
+    : typeof resource.websites === 'string' && resource.websites.trim() !== '' // fallback if plural in JSON
+    ? resource.websites.split(',').map((w) => w.trim()).filter(Boolean)
+    : Array.isArray(resource.websites)
+    ? resource.websites
+    : [];
+
+  // Ensure all URLs have a valid https:// prefix
+  const websites = rawWebsites.map((url) =>
+    /^https?:\/\//i.test(url) ? url : `https://${url}`
+  );
+
   // Helper to render POCs (handles string, array of strings, or objects with name/title)
   const renderPocs = () => {
     if (!resource.poc) return null;
