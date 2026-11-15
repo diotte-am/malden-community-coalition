@@ -8,14 +8,11 @@ import './Navbar.css';
 // 2. Import local asset adjusted for the new folder depth
 import mccLogo from '../../assets/MCC.png';
 
-export default function Navbar() {
-  const { t, i18n } = useTranslation();
+// 3. Import your reusable LanguageSelector component
+import LanguageSelector from '../LanguageSelector/LanguageSelector'; // Adjust path if needed based on your folder structure
 
-  // Handler function to change language from the dropdown menu selection
-  const handleLanguageChange = (e) => {
-    const selectedLang = e.target.value;
-    i18n.changeLanguage(selectedLang);
-  };
+export default function Navbar() {
+  const { t } = useTranslation();
 
   return (
     <nav className="navbar-element">
@@ -60,23 +57,8 @@ export default function Navbar() {
 
         {/* Right Side Group: Stays isolated on the right edge */}
         <div className="navbar-right-wing">
-          {/* Accessible Dropdown Language Menu Selector */}
-          <div className="lang-select-wrapper">
-            <label htmlFor="navbar-lang-select" className="visually-hidden">
-              Select Language
-            </label>
-            <select 
-              id="navbar-lang-select"
-              className="lang-dropdown-menu" 
-              value={i18n.language?.split('-')[0] || 'en'} // Prevents 'en-US' from breaking 'en' value matching
-              onChange={handleLanguageChange}
-            >
-              <option value="en">English</option>
-              <option value="es">Español</option>
-              <option value="pt">Português</option>
-              <option value="zh">简体中文</option>
-            </select>
-          </div>
+          {/* Reusable isolated Language Selector component */}
+          <LanguageSelector />
         </div>
 
       </div>

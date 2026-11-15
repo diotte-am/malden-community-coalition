@@ -53,16 +53,32 @@ export default function Resources() {
     }
 
     if (selectedCategory !== 'All') {
-      results = results.filter(item => item.category === selectedCategory);
+      results = results.filter(item => {
+        if (!item.category) return false;
+        // Handle category whether it's a single string or an array of categories
+        if (Array.isArray(item.category)) {
+          return item.category.includes(selectedCategory);
+        }
+        return item.category === selectedCategory;
+      });
     }
 
     return results;
   }, [searchQuery, selectedCategory, fuse]);
 
-  // Dynamically assemble drop-down filter menus from data rows
+  // Dynamically assemble unique drop-down filter menus from data rows (handling arrays & duplicates)
   const uniqueCategories = useMemo(() => {
-    const categories = new Set(resourceData.map(item => item.category).filter(Boolean));
-    return ['All', ...Array.from(categories)];
+    const categoriesSet = new Set(
+      resourceData
+        .map(item => item.category)
+        .flat() // Unpacks multi-value arrays (e.g. ["Food", "Housing"])
+        .filter(Boolean) // Removes null or empty strings
+    );
+    return ['All', ...Array.from(categoriesSet)].sort((a, b) => {
+      if (a === 'All') return -1;
+      if (b === 'All') return 1;
+      return a.localeCompare(b);
+    });
   }, []);
 
   return (
@@ -81,7 +97,7 @@ export default function Resources() {
           setSearchQuery={setSearchQuery}
           selectedCategory={selectedCategory}
           setSelectedCategory={setSelectedCategory}
-          categories={uniqueCategories} // Passes strings array perfectly!
+          categories={uniqueCategories} // Passes deduplicated strings array perfectly!
           searchPlaceholder={t('resources:search_placeholder')}
           allCategoryLabel={t('resources:all_categories_label')}
           selectorType="dropdown" // Retains your existing layout appearance

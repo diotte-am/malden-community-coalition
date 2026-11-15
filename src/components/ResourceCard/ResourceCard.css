@@ -10,13 +10,21 @@
 }
 
 .resource-action-container {
-  margin-top: 0.25rem;
+  margin-top: 0; /* Cleaned up duplicate selector from your original code */
 }
 
 .resource-visit-btn {
   display: inline-block;
   text-decoration: none;
   text-align: center;
+}
+
+/* --- NEW: Container for multiple category badges --- */
+.card-badge-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
 }
 
 /* Bottom row layout container */
@@ -28,14 +36,54 @@
   gap: 1rem;
 }
 
-.resource-action-container {
-  margin-top: 0;
-}
-
 /* Subtle, right-aligned timestamp */
 .resource-updated-date {
   font-size: 0.75rem;
   color: #888888;
   white-space: nowrap;
   margin-left: auto; /* Pushes to the far right even if there is no visit website button */
+}
+
+/* --- NEW: Responsive adjustment for mobile screens --- */
+@media (max-width: 600px) {
+  .resource-card-bottom-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .resource-updated-date {
+    margin-left: 0; /* Reset auto margin on mobile so it doesn't float oddly */
+  }
+}
+
+/* Container for the category badges in the top right of the card */
+.card-badge-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
+  align-items: center;
+  max-width: 60%; /* Keeps long categories from overflowing into the title */
+}
+
+/* Modern pill styling for each category */
+.card-meta-badge {
+  display: inline-block;
+  background-color: var(--brand-orange-light, #fff2eb); /* Soft tinted background */
+  color: var(--brand-orange, #e65c00);                  /* Vibrant accent text */
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;                              /* Fully rounded pill shape */
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+/* Ensure the header row aligns the title and badges nicely */
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
 }

@@ -21,7 +21,8 @@
   "contact_labels": {
     "poc": "联络点",
     "phone": "电话",
-    "email": "电子邮件"
+    "email": "电子邮件",
+    "website": "网站"
   },
   "fallbacks": {
     "no_description": "没有可用的描述。"

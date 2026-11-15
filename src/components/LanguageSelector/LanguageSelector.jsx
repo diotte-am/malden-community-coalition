@@ -18,7 +18,7 @@ export default function LanguageSelector() {
   return (
     <div className="language-selector-wrapper">
       <label htmlFor="global-lang-select" className="language-label">
-        <span aria-hidden="true">🌐</span> {t('nav.language_label', 'Language:')}
+        {t('nav.language_label', 'Language:')}
       </label>
       <select
         id="global-lang-select"
@@ -30,6 +30,7 @@ export default function LanguageSelector() {
         <option value="es">Español</option>
         <option value="pt">Português</option>
         <option value="zh">中文 (简体)</option>
+        <option value="ht">Kreyòl ayisyen</option>
       </select>
     </div>
   );
