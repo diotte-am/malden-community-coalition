@@ -13,6 +13,7 @@ import resourceData from '../../data/resources.json';
 import ResourceCard from '../../components/ResourceCard';
 import PageHero from '../../components/PageHero';
 import FilterDashboard from '../../components/FilterDashboard'; // <-- Mounted generic controller
+import UpdateBanner from '../../components/UpdateBanner';
 
 export default function Resources() {
   const { t, i18n } = useTranslation();
@@ -37,7 +38,14 @@ export default function Resources() {
   // Initialize and memoize Fuse.js search settings
   const fuse = useMemo(() => {
     const options = {
-      keys: ['name', 'category', descKey],
+      keys: [
+        'name',
+        'category',
+        descKey,
+        'location',
+        'meeting_place',
+        'meeting_time',
+      ],
       threshold: 0.3,
       ignoreLocation: true
     };
@@ -118,6 +126,9 @@ export default function Resources() {
         </div>
         
       </main>
+
+      {/* Fixed Bottom Organization Update Banner */}
+      <UpdateBanner />
     </>
   );
 }

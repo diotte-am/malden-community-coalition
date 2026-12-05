@@ -9,5 +9,11 @@
     "housing": "Housing & Utility Stability",
     "legal": "Legal Aid & Advocacy",
     "health": "Healthcare & Crisis Support"
-  }
+  },
+  "update_banner": {
+  "heading": "Does your organization serve Malden, MA?",
+  "link_text": "Contact MCoCo",
+  "subtext_suffix": "to add or update your information."
+}
+
 }

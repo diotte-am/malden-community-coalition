@@ -3,7 +3,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
 }
 
 .resources-search-input {
@@ -20,6 +20,13 @@
   border: 1px solid var(--border-color, #e0e0e0);
   min-width: 180px;
 }
+
+/* Reserve space at the bottom of the page so the fixed bar never covers the last card */
+.page-container {
+  padding-bottom: 4.5rem;
+}
+
+
 
 /* Page Empty State Message */
 .resources-empty-state {

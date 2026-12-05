@@ -9,6 +9,8 @@
         ],
         "phone": "781-324-0396",
         "website": "https://www.bmop.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -18,7 +20,7 @@
         "desc_pt": "Somos a principal orquestra dos Estados Unidos dedicada exclusivamente a encomendar, executar e gravar música dos séculos XX e XXI.",
         "desc_zh": "我们是美国首屈一指的乐团，专门致力于委托、表演和录制二十世纪和二十一世纪的音乐。",
         "desc_ht": "Nou se premye òkès ​​Ozetazini ki dedye sèlman nan komisyonin, fè, ak anrejistreman mizik nan ventyèm ak ventyèm syèk la.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 102,
@@ -36,16 +38,18 @@
         "email": "info@chinesecultureconnection.org",
         "phone": "781-321-6316",
         "website": "https://www.chinesecultureconnection.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
         ],
         "desc_en": "Through diverse educational programs, cross-cultural dialogues, and special events, the CCC empowers Chinese immigrants and Chinese descendants of the Greater Boston Area to appreciate and retain their heritage, develop bicultural fluency, and enrich others with a deeper understanding of Chinese language and culture.",
-        "desc_es": "A través de diversos programas educativos, diálogos interculturales y eventos especiales, el CCC capacita a los inmigrantes chinos y a los descendientes de chinos del área metropolitana de Boston para que aprecien y conserven su herencia, desarrollen fluidez bicultural y enriquezcan a otros con una comprensión más profunda del idioma y la cultura chinos.",
+        "desc_es": "A través de diversos programas educativos, diálogos interculturales y eventos especiales, el CCC capacita a los inmigrantes chinos y a los descendientes chinos del área metropolitana de Boston para que aprecien y conserven su herencia, desarrollen fluidez bicultural y enriquezcan a otros con una comprensión más profunda del idioma y la cultura chinos.",
         "desc_pt": "Através de diversos programas educativos, diálogos interculturais e eventos especiais, o CCC capacita os imigrantes chineses e os descendentes de chineses da área metropolitana de Boston a apreciar e reter a sua herança, a desenvolver a fluência bicultural e a enriquecer outros com uma compreensão mais profunda da língua e da cultura chinesas.",
         "desc_zh": "通过多样化的教育项目、跨文化对话和特别活动，CCC帮助大波士顿地区的华人移民和华人后裔欣赏和保留他们的传统，培养双文化的流畅性，并让他人对中国语言和文化有更深入的了解。",
         "desc_ht": "Atravè divès pwogram edikatif, dyalòg trans-kiltirèl, ak evènman espesyal, CCC a pèmèt imigran Chinwa yo ak desandan Chinwa yo nan zòn Greater Boston pou yo apresye epi kenbe eritaj yo, devlope pale bikiltirèl, epi anrichi lòt moun ak yon konpreyansyon pi pwofon sou lang ak kilti Chinwa.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 103,
@@ -54,6 +58,8 @@
         "email": "creativemalden22@gmail.com",
         "phone": null,
         "website": "https://creativemalden.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -63,7 +69,7 @@
         "desc_pt": "Nossos programas oferecem eventos artísticos gratuitos para a comunidade, dão apoio financeiro às crianças em idade escolar para terem acesso a aulas criativas de alta qualidade e apoiam a arte pública.",
         "desc_zh": "我们的计划为社区提供免费的艺术活动，为学童提供经济支持以参加高质量的创意课程，并支持公共艺术。",
         "desc_ht": "Pwogram nou yo ofri evènman atistik gratis pou kominote a, bay timoun lekòl sipò finansye pou jwenn aksè nan klas kreyatif kalite siperyè, epi sipòte atis piblik.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 104,
@@ -78,6 +84,8 @@
         ],
         "phone": "508-921-0743",
         "website": "https://www.gmaacc.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -86,19 +94,18 @@
         "desc_es": "La Coalición de la Comunidad Asiático-Americana de Greater Malden (GMAACC) es una organización de base sin fines de lucro dirigida por la comunidad que sirve y genera poder con los miembros de la comunidad asiático-americana de las islas del Pacífico (AAPI) del área metropolitana de Malden. Nuestro trabajo incluye brindar servicios directos, fortalecer coaliciones y abogar por el bienestar y la equidad de la comunidad.",
         "desc_pt": "A Greater Malden Asian American Community Coalition (GMAACC) é uma organização sem fins lucrativos de base comunitária que serve e constrói poder com membros da comunidade asiático-americana das Ilhas do Pacífico (AAPI) da área metropolitana de Malden. O nosso trabalho inclui a prestação de serviços diretos, o fortalecimento de coligações e a defesa do bem-estar e da equidade da comunidade.",
         "desc_zh": "大马尔登亚裔美国人社区联盟 (GMAACC) 是一个草根、社区主导的非营利组织，为大马尔登地区的亚裔美国人太平洋岛民 (AAPI) 社区成员提供服务并建立权力。我们的工作包括提供直接服务、加强联盟以及倡导社区福祉和公平。",
-        "desc_ht": "Greater Malden Asian American Community Coalition (GMAACC) se yon òganizasyon san bi likratif ki ap dirije ak kominote a ki sèvi ak bati pouvwa ak manm kominote Azyatik Ameriken Zile Pasifik yo (AAPI) nan pi gwo zòn Malden an. Travay nou an gen ladan bay sèvis dirèk, ranfòse kowalisyon yo, ak defann byennèt ak ekite kominote a.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Greater Malden Asian American Community Coalition (GMAACC) se yon òganizasyon san bi likratif ki ap dirije yon kominote ki sèvi ak bati pouvwa ak manm kominote Azyatik Ameriken Zile Pasifik yo (AAPI) nan zòn pi gwo Malden. Travay nou an gen ladan bay sèvis dirèk, ranfòse kowalisyon yo, ak defann byennèt ak ekite kominote a.",
+        "last_updated": null
     },
     {
         "id": 105,
         "name": "Malden Arts",
         "poc": "Ryan O'Malley",
-        "email": [
-            "ryan.j.om@gmail.com",
-            "info@maldenarts.org"
-        ],
+        "email": "maldenarts02148@gmail.com",
         "phone": null,
         "website": "https://www.facebook.com/profile.php?id=100064552877234",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -108,7 +115,7 @@
         "desc_pt": "Um grupo para interessados ​​nos projetos artísticos de Malden e outras iniciativas artísticas na área.",
         "desc_zh": "一个针对马尔登艺术项目和该地区其他艺术活动感兴趣的人的团体。",
         "desc_ht": "Yon gwoup pou moun ki enterese nan pwojè atizay Malden yo ak lòt inisyativ atizay nan zòn nan.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 106,
@@ -117,6 +124,8 @@
         "email": "maldentroop603@gmail.com",
         "phone": "781-321-1222",
         "website": "https://www.facebook.com/Malden603/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -126,15 +135,17 @@
         "desc_pt": "A Tropa 603 faz parte da comunidade há mais de 100 anos. Meninos de 11 a 18 anos compõem a Tropa 603. A maioria de nossos escoteiros iniciou sua carreira de escoteiros nos escoteiros, mas qualquer pessoa interessada em atividades ao ar livre, recreação e atividades ao ar livre e artesanato escoteiro é bem-vinda.",
         "desc_zh": "603 部队已经成为社区的一部分已有 100 多年的历史。 603 部队由 11 岁至 18 岁的男孩组成。我们的大多数童子军都是在童子军中开始童子军生涯的，但欢迎任何对户外活动、户外休闲和活动以及童子军工艺感兴趣的人加入。",
         "desc_ht": "Twoup 603 te fè pati kominote a pou plis pase 100 ane. Ti gason ki gen laj 11 jiska 18 an fòme Troop 603. Pifò nan Scout nou yo te kòmanse karyè eskout yo nan Cub Scouts, men nenpòt moun ki enterese nan deyò, rekreyasyon ak aktivite deyò, ak navèt eskout yo akeyi yo rantre nan.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 107,
         "name": "Malden Cultural Council",
         "poc": null,
         "email": "malden.cultural@gmail.com",
-        "phone": "781-606-0956",
-        "website": "https://massculturalcouncil.org/local-council/malden/",
+        "phone": "857-540-3278",
+        "website": "https://maldenculturalcouncil.org",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -144,7 +155,7 @@
         "desc_pt": "O principal objetivo do Conselho Cultural de Malden é recomendar o desembolso de fundos estaduais alocados a Malden pelo Conselho Cultural de Massachusetts para programas de artes, humanidades e ciências interpretativas.",
         "desc_zh": "马尔登文化委员会的主要目的是建议支付马萨诸塞州文化委员会分配给马尔登的艺术、人文和解释性科学项目的国家资金。",
         "desc_ht": "Objektif prensipal Konsèy Kiltirèl Malden an se rekòmande pou debouse lajan eta a ke Konsèy Kiltirèl Massachusetts Massachusetts pou pwogram atizay, syans imanitè ak syans entèpretasyon te atribye ba Malden.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-22"
     },
     {
         "id": 108,
@@ -153,6 +164,8 @@
         "email": "maldenforpalestine@gmail.com",
         "phone": null,
         "website": "https://linktr.ee/maldenforpalestine?fbclid=PAZXh0bgNhZW0CMTEAAaZ4jWyPMp3uwC1oQ4H-yst6ONnvfjwQeIjhV2phYBlmTosqquusChhPoZU_aem_-YAwF8-rXJSuvoWrS389ZA",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -162,7 +175,7 @@
         "desc_pt": "Junte-se ao nosso apelo por um cessar-fogo permanente agora na Palestina!",
         "desc_zh": "现在就加入我们呼吁巴勒斯坦永久停火的行列吧！",
         "desc_ht": "Antre nan apèl nou an pou yon sispann dife pèmanan kounye a nan Palestine kounye a!",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 109,
@@ -171,16 +184,18 @@
         "email": "girlscoutsofmalden@gmail.com",
         "phone": null,
         "website": "https://www.facebook.com/girlscoutsofmalden100",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
         ],
         "desc_en": "Girl Scouting builds girls of courage, confidence, and character, who make the world a better place. Most troops meet once a week on Fridays, in various spaces throughout town. In these meetings they work towards earning Badges, patches girls place on their vests or sashes, boasting that they have mastered a certain skill. Badge topics range from Cooking to Camping, Independence to successful Teamwork. They typically also brainstorm and execute various ways to make their community a better place. Girl Scouts are turning young girls and women everywhere into leaders.",
-        "desc_es": "Girl Scouts forma niñas con valor, confianza y carácter, que hacen del mundo un lugar mejor. La mayoría de las tropas se reúnen una vez a la semana los viernes, en varios espacios de la ciudad. En estas reuniones trabajan para ganar insignias, parches que las niñas colocan en sus chalecos o fajines, alardeando de haber dominado una determinada habilidad. Los temas de las insignias van desde la cocina hasta el camping, desde la independencia hasta el trabajo en equipo exitoso. Por lo general, también intercambian ideas y ejecutan diversas formas de hacer de su comunidad un lugar mejor. Las Girl Scouts están convirtiendo a niñas y mujeres jóvenes de todo el mundo en líderes.",
+        "desc_es": "Girl Scouts forma niñas con valor, confianza y carácter, que hacen del mundo un lugar mejor. La mayoría de las tropas se reúnen una vez por semana, los viernes, en varios espacios de la ciudad. En estas reuniones trabajan para ganar insignias, parches que las niñas colocan en sus chalecos o fajines, alardeando de haber dominado una determinada habilidad. Los temas de las insignias van desde la cocina hasta el camping, desde la independencia hasta el trabajo en equipo exitoso. Por lo general, también intercambian ideas y ejecutan varias formas de hacer de su comunidad un lugar mejor. Las Girl Scouts están convirtiendo a niñas y mujeres jóvenes de todo el mundo en líderes.",
         "desc_pt": "O escotismo desenvolve meninas com coragem, confiança e caráter, que tornam o mundo um lugar melhor. A maioria das tropas se reúne uma vez por semana às sextas-feiras, em vários espaços da cidade. Nessas reuniões, eles trabalham para ganhar Distintivos, emblemas que as meninas colocam em seus coletes ou faixas, gabando-se de terem dominado uma determinada habilidade. Os tópicos do selo variam de culinária a acampar, independência ao trabalho em equipe bem-sucedido. Eles normalmente também fazem brainstorming e executam diversas maneiras de tornar sua comunidade um lugar melhor. As escoteiras estão transformando meninas e mulheres de todo o mundo em líderes.",
         "desc_zh": "女童子军培养女孩的勇气、自信和品格，让世界变得更美好。大多数部队每周周五在城镇的不同地点开会一次。在这些会议中，她们努力赢得徽章，女孩们将徽章贴在她们的背心或腰带上，吹嘘她们已经掌握了某种技能。徽章主题范围从烹饪到露营、独立到成功的团队合作。他们通常还会集思广益并执行各种方法来使社区变得更美好。女童子军正在将世界各地的年轻女孩和妇女培养成领导者。",
-        "desc_ht": "Girl Scouting bati tifi nan kouraj, konfyans, ak karaktè, ki fè mond lan yon pi bon kote. Pifò twoup yo rankontre yon fwa pa semèn vandredi, nan divès espas atravè vil la. Nan reyinyon sa yo, yo travay pou yo touche Badges, plak tifi yo mete sou vès yo oswa sentiwon yo, pou fè grandizè ke yo metrize yon sèten konpetans. Sijè badj yo varye soti nan Kwit manje nan kan, endepandans nan travay ann ekip ki gen siksè. Yo tipikman tou brase lide epi egzekite divès fason pou fè kominote yo a yon pi bon plas. Girl Scouts ap fè jèn fi ak fanm toupatou nan lidè.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Girl Scouting bati tifi nan kouraj, konfyans, ak karaktè, ki fè mond lan yon pi bon kote. Pifò twoup yo rankontre yon fwa pa semèn vandredi, nan divès espas atravè vil la. Nan reyinyon sa yo, yo travay pou yo touche Badges, plak tifi yo mete sou vès yo oswa sentiwon yo, vante ke yo metrize yon sèten konpetans. Sijè badj yo varye soti nan Kwit manje nan kan, endepandans nan travay ann ekip ki gen siksè. Yo tipikman tou brase lide epi egzekite divès fason pou fè kominote yo a yon pi bon plas. Girl Scouts ap fè jèn fi ak fanm toupatou nan lidè.",
+        "last_updated": "2026-11-10"
     },
     {
         "id": 110,
@@ -192,16 +207,18 @@
         "email": "info@maldenislamiccenter.org",
         "phone": "781-605-0759",
         "website": "https://maldenislamiccenter.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
         ],
         "desc_en": "The purpose of MIC is to carry on religious, charitable, and educational activities in conformity with the religion of Islam; to do each and everything necessary, suitable, or proper for accomplishment of these objectives, including, but not limited to the following:\r\n–   To conduct religious services and prayers.\r\n–   To teach, and to disseminate the faith among Muslims and non-Muslims.\r\n–   To establish and operate a mosque, Islamic center, Islamic school, and meeting places.\r\n–   To strengthen fraternal bonds and brotherly relationships among Muslims.\r\n–   To revitalize cooperative endeavors with other Muslims organizations.\r\n–   To promote friendly relations and understanding between Muslims and followers of other faiths.",
         "desc_es": "El objetivo del MIC es llevar a cabo actividades religiosas, caritativas y educativas de conformidad con la religión del Islam; hacer todo lo necesario, adecuado o adecuado para el logro de estos objetivos, incluidos, entre otros, los siguientes:\r\n–   Para llevar a cabo servicios religiosos y oraciones.\r\n–   Enseñar y difundir la fe entre musulmanes y no musulmanes.\r\n–   Establecer y operar una mezquita, un centro islámico, una escuela islámica y lugares de reunión.\r\n–   Fortalecer los lazos fraternos y las relaciones fraternales entre los musulmanes.\r\n–   Revitalizar los esfuerzos cooperativos con otras organizaciones musulmanas.\r\n–   Promover relaciones amistosas y el entendimiento entre musulmanes y seguidores de otras religiones.",
-        "desc_pt": "O objectivo do MIC é realizar actividades religiosas, de caridade e educativas em conformidade com a religião do Islão; fazer tudo e qualquer coisa necessária, adequada ou adequada para a realização desses objetivos, incluindo, mas não se limitando ao seguinte:\r\n–   Para realizar serviços religiosos e orações.\r\n–   Ensinar e disseminar a fé entre muçulmanos e não-muçulmanos.\r\n–   Estabelecer e operar uma mesquita, centro islâmico, escola islâmica e locais de encontro.\r\n–   Fortalecer os laços fraternos e as relações fraternas entre os muçulmanos.\r\n–   Para revitalizar esforços cooperativos com outras organizações muçulmanas.\r\n–   Promover relações amigáveis ​​e compreensão entre muçulmanos e seguidores de outras religiões.",
+        "desc_pt": "O objectivo do MIC é realizar actividades religiosas, de caridade e educativas em conformidade com a religião do Islão; fazer tudo e qualquer coisa necessária, adequada ou adequada para a realização desses objetivos, incluindo, mas não se limitando ao seguinte:\r\n–   Para realizar serviços religiosos e orações.\r\n–   Ensinar e disseminar a fé entre muçulmanos e não-muçulmanos.\r\n–   Estabelecer e operar uma mesquita, centro islâmico, escola islâmica e locais de encontro.\r\n–   Para fortalecer os laços fraternos e as relações fraternas entre os muçulmanos.\r\n–   Para revitalizar esforços cooperativos com outras organizações muçulmanas.\r\n–   Promover relações amigáveis ​​e compreensão entre muçulmanos e seguidores de outras religiões.",
         "desc_zh": "MIC的宗旨是开展符合伊斯兰教义的宗教、慈善和教育活动；为实现这些目标做一切必要的、适当的或适当的事情，包括但不限于以下内容：\r\n–  进行宗教仪式和祈祷。\r\n– 在穆斯林和非穆斯林中教导和传播信仰。\r\n– 建立和经营清真寺、伊斯兰中心、伊斯兰学校和聚会场所。\r\n– 加强穆斯林之间的兄弟情谊和兄弟关系。\r\n– 重振与其他穆斯林组织的合作。\r\n– 促进穆斯林和其他信仰的追随者之间的友好关系和理解。",
-        "desc_ht": "Objektif MIC se fè aktivite relijye, charitab, ak edikasyon an konfòmite ak relijyon Islam; fè tout sa ki nesesè, apwopriye oswa apwopriye pou akonplisman objektif sa yo, ki gen ladan, men pa limite a sa ki annapre yo:\r\n–   Pou fè sèvis relijye ak lapriyè.\r\n–   Pou anseye, ak gaye lafwa nan mitan Mizilman ak moun ki pa Mizilman yo.\r\n–   Pou etabli ak opere yon moske, sant Islamik, lekòl Islamik, ak kote reyinyon.\r\n–   Pou ranfòse lyen fratènèl ak relasyon fratènèl pami Mizilman yo.\r\n–   Pou revitalize efò koperativ ak lòt òganizasyon Mizilman yo.\r\n–   Pou ankouraje relasyon amikal ak konpreyansyon ant Mizilman ak disip lòt relijyon yo.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Objektif MIC se fè aktivite relijye, charitab, ak edikasyon an konfòmite ak relijyon Islam; fè chak ak tout sa ki nesesè, apwopriye oswa apwopriye pou akonplisman objektif sa yo, ki gen ladan, men pa limite a sa ki annapre yo:\r\n–   Pou fè sèvis relijye ak lapriyè.\r\n–   Pou anseye, epi gaye lafwa nan mitan Mizilman ak moun ki pa Mizilman yo.\r\n–   Pou etabli ak opere yon moske, sant Islamik, lekòl Islamik, ak kote reyinyon.\r\n–   Pou ranfòse lyen fratènèl ak relasyon fratènèl pami Mizilman yo.\r\n–   Pou revitalize inisyativ koperativ ak lòt òganizasyon Mizilman yo.\r\n–   Pou ankouraje relasyon amikal ak konpreyansyon ant Mizilman ak disip lòt lafwa.",
+        "last_updated": null
     },
     {
         "id": 111,
@@ -210,6 +227,8 @@
         "email": "maldenjewishalliance@gmail.com",
         "phone": null,
         "website": "https://www.facebook.com/profile.php?id=61566762042928",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -219,33 +238,40 @@
         "desc_pt": "A Malden Jewish Alliance dedica-se ao combate ao anti-semitismo e ao ódio na comunidade de Malden.\r\n\r\nEstamos trabalhando para que os judeus e israelenses estejam seguros em Malden e no mundo. Nesse sentido, buscamos aliados para fortalecer nossa missão.",
         "desc_zh": "马尔登犹太联盟致力于打击马尔登社区的反犹太主义和仇恨。\r\n\r\n我们正在努力确保犹太人和以色列人在马尔登和世界上的安全。在这方面，我们寻求盟友来加强我们的使命。",
         "desc_ht": "Malden Jewish Alliance dedye a konbat antisemit ak rayisman nan kominote Malden an.\r\n\r\nNou ap travay pou pèp jwif ak Izraelyen yo an sekirite nan Malden ak nan mond lan. Nan sans sa a, nou chèche alye pou ranfòse misyon nou.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 112,
         "name": "Malden Kiwanis",
         "poc": {
-            "name": "Robin Jorgensen",
+            "name": "David Irvin",
             "title": "President Malden Kiwanis"
         },
         "email": "maldenkiwanis@gmail.com",
         "phone": null,
         "website": "https://www.facebook.com/maldenkiwanis/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
-        "desc_en": "Malden Kiwanis, part of Kiwanis International serves the children of Malden.",
-        "desc_es": "Malden Kiwanis, parte de Kiwanis International, sirve a los niños de Malden.",
-        "desc_pt": "Malden Kiwanis, parte da Kiwanis International, atende as crianças de Malden.",
-        "desc_zh": "马尔登基瓦尼斯 (Malden Kiwanis) 是基瓦尼斯国际 (Kiwanis International) 的一部分，为马尔登 (Malden) 的孩子们提供服务。",
-        "desc_ht": "Malden Kiwanis, yon pati nan Kiwanis International sèvi timoun yo nan Malden.",
-        "last_updated": "2026-11-14"
+        "desc_en": "Malden Kiwanis, part of Kiwanis International, serves the children of Malden through scholarships, Holiday Baskets, and Bubbles and Books. We also proudly sponsor two local Key Clubs at Malden High School and Mystic Valley.",
+        "desc_es": "Malden Kiwanis, parte de Kiwanis International, brinda servicios a los niños de Malden a través de becas, Holiday Baskets y Bubbles and Books. También patrocinamos con orgullo dos Key Clubs locales en Malden High School y Mystic Valley.",
+        "desc_pt": "Malden Kiwanis, parte da Kiwanis International, atende as crianças de Malden por meio de bolsas de estudo, cestas de férias e bolhas e livros. Também patrocinamos orgulhosamente dois Key Clubs locais na Malden High School e Mystic Valley.",
+        "desc_zh": "马尔登基瓦尼斯 (Malden Kiwanis) 是基瓦尼斯国际 (Kiwanis International) 的一部分，通过奖学金、节日篮、泡泡和书籍为马尔登的孩子们提供服务。我们还自豪地赞助马尔登高中和神秘谷的两个当地重点俱乐部。",
+        "desc_ht": "Malden Kiwanis, ki fè pati Kiwanis International, sèvi timoun Malden atravè bous detid, Holiday Baskets, ak Bubbles and Books. Nou fyè tou patwone de kle Club lokal nan Malden High School ak Mystic Valley.",
+        "last_updated": "2026-11-13"
     },
     {
         "id": 113,
         "name": "Massachusetts Alliance of Portuguese Speakers",
-        "poc": "Fania da Silva",
-        "email": "fdasilva@maps-inc.org",
-        "phone": "617-917-4556",
+        "poc": {
+            "name": "Alirio Pereira",
+            "title": "CPO"
+        },
+        "email": "apereira@maps-inc.org",
+        "phone": "617-864-7600",
         "website": "https://maps-inc.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -255,7 +281,7 @@
         "desc_pt": "Assistência à Cidadania e Imigração, Apoio às vítimas de DV/SA, Prevenção e Rastreio do VIH, IST e HEP C, apoio à saúde mental a curto prazo, Serviços Clínicos para Crianças e Famílias, Serviços para Idosos, Programa Educacional Drunk Drive, IPAEP, Assistência ao Seguro de Saúde",
         "desc_zh": "公民身份和移民援助、对 DV/SA 受害者的支持、艾滋病毒、性传播感染和 HEP C 的预防和筛查、短期心理健康支持、儿童和家庭临床服务、老年服务、醉酒驾驶教育计划、IPAEP、健康保险援助",
         "desc_ht": "Asistans Sitwayènte ak Imigrasyon, Sipò pou viktim DV/SA, Prevansyon ak Depistaj VIH, STI ak HEP C, sipò pou sante mantal alontèm, Sèvis klinik pou timoun ak fanmi, Sèvis pou granmoun aje, Pwogram Edikasyon pou Kondui Soulè, IPAEP, Asistans Asirans Sante.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-20"
     },
     {
         "id": 114,
@@ -270,6 +296,8 @@
         ],
         "phone": "646-535-1481",
         "website": "https://www.monkeyhouselovesme.com/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -279,7 +307,7 @@
         "desc_pt": "Monkeyhouse, uma premiada organização sem fins lucrativos que conecta comunidades por meio de coreografias, incentiva pessoas de todas as idades a se moverem com significado.",
         "desc_zh": "Monkeyhouse 是一家屡获殊荣的非营利组织，通过编舞将社区联系起来，鼓励各个年龄段的人们进行有意义的活动。",
         "desc_ht": "Monkeyhouse, yon san bi likratif ki genyen prim ki konekte kominote yo atravè koregrafi, ankouraje moun tout laj pou yo avanse ak sans.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 115,
@@ -291,6 +319,8 @@
         ],
         "phone": "617-538-5049",
         "website": "https://www.facebook.com/northshorehispanicassociation/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -300,7 +330,7 @@
         "desc_pt": "A NSHA é uma organização sem fins lucrativos cuja missão é fortalecer uma comunidade hispânica próspera na área de North Shore através da conscientização cultural, atividades educacionais e envolvimento comunitário. O objetivo é melhorar e elevar toda a comunidade de North Shore, identificando aquilo que nos torna iguais, ao mesmo tempo que celebramos os dons e contribuições únicos que cada uma das culturas hispânicas e de outras culturas contribui para toda a comunidade. Os eventos locais, nacionais e globais exigem uma maior compreensão e aceitação de culturas e ideias diferentes das nossas. Esta é a singularidade da América e a fonte da sua força e resistência.",
         "desc_zh": "NSHA 是一个非营利组织，其使命是通过文化意识、教育活动和社区参与来加强北岸地区繁荣的西班牙裔社区。其目标是通过确定我们的相同点来增强和提升整个北岸社区，同时庆祝西班牙裔和其他文化各自为整个社区做出的独特礼物和贡献。地方、国家和全球活动需要更好地理解和接受不同于我们自己的文化和思想。这是美国的独特之处，也是美国力量和耐力的源泉。",
         "desc_ht": "NSHA se yon òganizasyon san bi likratif ki gen misyon pou ranfòse yon kominote Panyòl k ap pwospere nan zòn North Shore atravè konsyans kiltirèl, aktivite edikatif ak patisipasyon kominote a. Objektif la se amelyore ak leve tout kominote North Shore la nan idantifye sa ki fè nou menm pandan y ap selebre kado ak kontribisyon inik Panyòl yo ak lòt kilti yo chak kontribye nan tout kominote a. Evènman lokal, nasyonal ak mondyal mande pou pi gwo konpreyansyon ak akseptasyon nan kilti ak lide diferan de pwòp pa nou. Sa a se inik nan Amerik ak sous la nan fòs li yo ak andirans.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 116,
@@ -309,6 +339,8 @@
         "email": "calvinpomerantz@gmail.com",
         "phone": null,
         "website": null,
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -318,7 +350,7 @@
         "desc_pt": "Fornecendo comunidade para os jogadores de Malden e de outros lugares.  Estamos felizes em trabalhar com outras organizações em Malden assim que surgir a oportunidade.",
         "desc_zh": "为 Malden 及其他地区的玩家提供社区。  当机会到来时，我们很高兴与马尔登的其他组织合作。",
         "desc_ht": "Bay kominote pou joueurs yo nan Malden ak pi lwen.  Nou kontan travay ak lòt òganizasyon nan Malden kòm opòtinite a rive.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 117,
@@ -330,6 +362,8 @@
         ],
         "phone": "781-321-6400",
         "website": "https://urbanmediaarts.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -339,7 +373,7 @@
         "desc_pt": "UMA, Urban Media Arts, anteriormente conhecida como MATV, Malden’s Media Center é uma organização sem fins lucrativos 501(c)(3) que oferece recursos de produção de TV/vídeo, oficinas de educação para a mídia, jornalismo cidadão, podcasting, narrativa multimídia, uma galeria de arte física e virtual, um programa de leitura comunitária e oportunidades de networking, tanto online quanto pessoalmente.  Orgulhosamente sediada em Malden, MA, a UMA atende a cidade de Malden e estende seus programas e ofertas à área circundante e à comunidade global da qual faz parte. Também estamos liderando uma iniciativa de calendário comunitário, usando maldenevents.com como plataforma.",
         "desc_zh": "UMA，城市媒体艺术，以前称为 MATV，马尔登媒体中心是一个 501(c)(3) 非营利组织，提供电视/视频制作资源、媒体教育研讨会、公民新闻、播客、多媒体故事讲述、实体和虚拟艺术画廊、社区阅读计划以及在线和面对面的社交机会。  UMA 自豪地总部位于马萨诸塞州马尔登，为马尔登市提供服务，并将其项目和服务扩展到周边地区和其所属的全球社区。我们还使用 maldenevents.com 作为平台，领导一项社区日历计划。",
         "desc_ht": "UMA, Urban Media Arts, ansyen ke yo rele MATV, Malden's Media Center se yon òganizasyon 501(c)(3) san bi likratif ki ofri resous pwodiksyon televizyon/videyo, atelye edikasyon medya, jounalis sitwayen, podcasting, rakonte istwa miltimedya, yon galri atizay fizik ak vityèl, yon pwogram lekti kominotè, ak opòtinite rezo, tou de sou entènèt ak an pèsòn.  Ak fyète ki baze nan Malden, MA, UMA sèvi vil Malden epi li pwolonje pwogram ak òf li yo nan zòn ki antoure ak kominote mondyal kote li fè pati. Nou ap dirije tou yon inisyativ kalandriye kominotè, lè l sèvi avèk maldenevents.com kòm yon platfòm.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 118,
@@ -348,6 +382,8 @@
         "email": "thegalleryat57@gmail.com",
         "phone": "781-480-1421",
         "website": "https://galleryat57.com/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -357,7 +393,7 @@
         "desc_pt": "Esperamos ser um centro de artes além da nossa loja física e online, tendo um ambiente de loja vibrante onde artistas e clientes se conhecem e se reúnem para se envolverem em processos criativos.",
         "desc_zh": "我们希望通过拥有一个充满活力的商店环境，让艺术家和顾客互相认识并聚集在一起参与创作过程，成为超越实体店和在线商店的艺术中心。",
         "desc_ht": "Se espwa nou pou nou vin yon sant pou atizay pi lwen pase magazen fizik ak sou entènèt nou an lè nou gen yon anviwònman magazen pwosede ki vibwan kote atis ak kliyan yo konnen youn lòt epi mete tèt yo ansanm pou angaje yo nan pwosesis kreyatif.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 119,
@@ -369,6 +405,8 @@
         "email": "onstagedanceco@gmail.com",
         "phone": null,
         "website": "https://www.onstagedanceco.com/index.html",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Arts",
             "Culture"
@@ -378,7 +416,7 @@
         "desc_pt": "A OnStage Dance Company se dedica a oferecer oportunidades de performance e coreografia para adultos que desejam manter a dança em suas vidas. Nosso compromisso em promover um ambiente inclusivo e acolhedor se reflete em nossas apresentações sazonais, festivais de dança, eventos e aulas voltados para a comunidade. A OnStage Dance Company foi projetada para manter a dança acessível, conectar-se com nossa comunidade e garantir que todos se sintam valorizados e capacitados.",
         "desc_zh": "OnStage Dance Company 致力于为那些希望将舞蹈融入生活的成年人提供表演和编舞的机会。我们致力于营造一个包容和热情的环境，这体现在我们的季节性表演、以社区为中心的舞蹈节、活动和课程中。 OnStage Dance Company 旨在让舞蹈变得触手可及，与我们的社区保持联系，并确保每个人都感到受到重视和被赋予权力。",
         "desc_ht": "OnStage Dance Company dedye a bay opòtinite pèfòmans ak koregrafi pou granmoun ki vle kenbe dans nan lavi yo. Angajman nou pou ankouraje yon anviwònman enklizif ak akeyan reflete atravè pèfòmans sezon, festival dans ki konsantre sou kominote a, evènman, ak klas yo. OnStage Dance Company fèt pou kenbe dans aksesib, konekte ak kominote nou an, epi asire ke tout moun santi yo valè ak pouvwa.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 120,
@@ -393,13 +431,15 @@
         ],
         "phone": "781-322-4500",
         "website": "https://www.maldenchamber.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Business",
         "desc_en": "Supporting and advocating for local businesses in Malden, MA since 1891.",
-        "desc_es": "Apoyando y defendiendo las empresas locales en Malden, MA desde 1891.",
+        "desc_es": "Apoyando y defendiendo a las empresas locales en Malden, MA desde 1891.",
         "desc_pt": "Apoiando e defendendo empresas locais em Malden, MA desde 1891.",
         "desc_zh": "自 1891 年以来一直支持和倡导马萨诸塞州马尔登的当地企业。",
         "desc_ht": "Sipòte ak defann biznis lokal yo nan Malden, MA depi 1891.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 121,
@@ -411,13 +451,15 @@
         ],
         "phone": "781-322-9309",
         "website": "https://www.facebook.com/MaldenCommunity/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "",
         "desc_es": "",
         "desc_pt": "",
         "desc_zh": "",
         "desc_ht": "",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 122,
@@ -432,13 +474,15 @@
             "801-662-9584"
         ],
         "website": null,
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "As an organization, we provide public service and civic engagement education to the Malden community and opportunities to volunteer and get engaged!",
         "desc_es": "Como organización, brindamos educación sobre servicio público y participación cívica a la comunidad de Malden y oportunidades para ser voluntario y participar.",
         "desc_pt": "Como organização, oferecemos serviço público e educação para o envolvimento cívico à comunidade de Malden e oportunidades de voluntariado e envolvimento!",
         "desc_zh": "作为一个组织，我们为马尔登社区提供公共服务和公民参与教育，以及志愿服务和参与的机会！",
         "desc_ht": "Kòm yon òganizasyon, nou bay sèvis piblik ak edikasyon sivik nan kominote Malden ak opòtinite pou sèvi kòm volontè ak angaje!",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 123,
@@ -454,13 +498,15 @@
         ],
         "phone": null,
         "website": "https://www.fellsmereheights.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "We are helping to keep Fellsmere Park remain forever open as a public park and playground consistent with the historic character of the Olmstead designed park. We are working to protect wildlife habitat and the watershed in Fellsmere Park and Fulton Heights in Medford. We are working to defend the generous donations made by mostly Malden residents to the Former Malden Hospital Trust to ensure assets and land in Malden and Medford between the Park and the Heights.  The Lantern Walk is the most visible activity. However joining our newsletter, will give information on dates for City of Malden meetings, Green Malden Fair,  community meetings, Urban Media Arts, etc",
         "desc_es": "Estamos ayudando a que Fellsmere Park permanezca abierto para siempre como parque público y área de juegos acorde con el carácter histórico del parque diseñado por Olmstead. Estamos trabajando para proteger el hábitat de la vida silvestre y la cuenca hidrográfica en Fellsmere Park y Fulton Heights en Medford. Estamos trabajando para defender las generosas donaciones realizadas por la mayoría de los residentes de Malden al Former Malden Hospital Trust para garantizar activos y terrenos en Malden y Medford entre Park y Heights.  El Lantern Walk es la actividad más visible. Sin embargo, al unirse a nuestro boletín informativo, se brindará información sobre las fechas de las reuniones de la ciudad de Malden, la feria Green Malden, las reuniones comunitarias, Urban Media Arts, etc.",
         "desc_pt": "Estamos ajudando a manter o Fellsmere Park sempre aberto como um parque público e playground consistente com o caráter histórico do parque projetado por Olmstead. Estamos trabalhando para proteger o habitat da vida selvagem e a bacia hidrográfica em Fellsmere Park e Fulton Heights em Medford. Estamos trabalhando para defender as generosas doações feitas principalmente por residentes de Malden ao Former Malden Hospital Trust para garantir ativos e terrenos em Malden e Medford entre Park e Heights.  O Lantern Walk é a atividade mais visível. No entanto, ao aderir à nossa newsletter, forneceremos informações sobre datas de reuniões da cidade de Malden, Green Malden Fair, reuniões comunitárias, Urban Media Arts, etc.",
         "desc_zh": "我们正在帮助费尔斯米尔公园作为一个公共公园和游乐场永远开放，并与奥姆斯特德设计的公园的历史特征保持一致。我们正在努力保护梅德福菲尔斯米尔公园和富尔顿高地的野生动物栖息地和流域。我们正在努力捍卫大多数马尔登居民向前马尔登医院信托基金会的慷慨捐赠，以确保公园和高地之间的马尔登和梅德福的资产和土地。  灯笼漫步是最引人注目的活动。然而，加入我们的时事通讯，将提供有关马尔登市会议、绿色马尔登博览会、社区会议、城市媒体艺术等日期的信息",
         "desc_ht": "N ap ede kenbe Fellsmere Park rete ouvè pou tout tan kòm yon pak piblik ak lakou rekreyasyon ki konsistan avèk karaktè istorik pak ki fèt Olmstead la. N ap travay pou pwoteje abita bèt sovaj yo ak basen vèsan nan Fellsmere Park ak Fulton Heights nan Medford. N ap travay pou defann donasyon jenere rezidan Malden yo fè pou Ansyen Malden Hospital Trust pou asire byen ak tè nan Malden ak Medford ant Park la ak Heights.  Lantern Walk se aktivite ki pi vizib. Sepandan rantre nan bilten nou an, pral bay enfòmasyon sou dat pou reyinyon vil Malden, Green Malden Fair, reyinyon kominotè, Urban Media Arts, elatriye.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 124,
@@ -469,13 +515,15 @@
         "email": "friendsofoakgroveinc@gmail.com",
         "phone": null,
         "website": "https://www.foogimalden.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "Our goal is to energize, mobilize, and galvanize residents to take action. From the greening of the neighborhood, to reducing crime, to connecting residents with each other and the City of Malden, we proactively seek out initiatives that promise to build a sense of community, beautify our surroundings, and instill pride in our wonderful urban neighborhood.",
-        "desc_es": "Nuestro objetivo es energizar, movilizar y galvanizar a los residentes para que tomen medidas. Desde la ecologización del vecindario hasta la reducción del crimen y la conexión de los residentes entre sí y con la ciudad de Malden, buscamos de manera proactiva iniciativas que prometan crear un sentido de comunidad, embellecer nuestro entorno e infundir orgullo por nuestro maravilloso vecindario urbano.",
+        "desc_es": "Nuestro objetivo es energizar, movilizar y galvanizar a los residentes para que tomen medidas. Desde hacer más ecológico el vecindario hasta reducir el crimen y conectar a los residentes entre sí y con la ciudad de Malden, buscamos de manera proactiva iniciativas que prometan crear un sentido de comunidad, embellecer nuestro entorno e infundir orgullo por nuestro maravilloso vecindario urbano.",
         "desc_pt": "Nosso objetivo é energizar, mobilizar e galvanizar os residentes para agirem. Desde a ecologização do bairro até à redução da criminalidade, passando pela ligação dos residentes entre si e com a cidade de Malden, procuramos proativamente iniciativas que prometam construir um sentido de comunidade, embelezar os nossos arredores e inspirar orgulho no nosso maravilhoso bairro urbano.",
         "desc_zh": "我们的目标是激励、动员和激励居民采取行动。从社区绿化到减少犯罪，再到居民之间以及马尔登市的联系，我们积极寻求能够建立社区意识、美化我们的环境并为我们美好的城市社区注入自豪感的举措。",
         "desc_ht": "Objektif nou se dinamize, mobilize, ak galvanize rezidan yo pran aksyon. Soti nan ekolojik katye a, nan diminye krim, nan konekte rezidan yo youn ak lòt ak Vil Malden, nou chèche pwoaktif inisyativ ki pwomèt pou konstwi yon sans kominote, anbeli anviwonman nou an, ak fyète nan bèl katye iben nou an.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 125,
@@ -487,13 +535,15 @@
         "email": "info@maldenhistoricalsociety.org",
         "phone": "781-338-9365",
         "website": "https://www.maldenhistoricalsociety.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "Our mission is to delve deep into the fabric of our past, uncovering the untold stories and hidden truths that shape our present reality.",
         "desc_es": "Nuestra misión es profundizar en el tejido de nuestro pasado, descubriendo las historias no contadas y las verdades ocultas que dan forma a nuestra realidad presente.",
         "desc_pt": "Nossa missão é mergulhar profundamente na estrutura do nosso passado, descobrindo as histórias não contadas e as verdades ocultas que moldam a nossa realidade presente.",
         "desc_zh": "我们的使命是深入研究我们过去的结构，揭示塑造我们当前现实的不为人知的故事和隐藏的真相。",
         "desc_ht": "Misyon nou se fouye byen fon nan twal sot pase nou an, dekouvwi istwa ki pa rakonte yo ak verite kache ki fòme reyalite nou an.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 126,
@@ -511,46 +561,70 @@
         "email": "maldenjuneteenth@gmail.com",
         "phone": null,
         "website": "https://www.facebook.com/MaldenJuneteenth",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "Malden Juneteenth Inc. is a group of community leaders who create awareness and educate the broader community about the history of the Juneteenth Holiday, also known as Freedom Day, Black Independence Day, Emancipation Day, or Jubilee Day. As the oldest national commemoration of the end of slavery in the United States it is incumbent upon African Americans and our allies to remember the significance of this moment in American history. This group holds its annual Malden Juneteenth event to combat racism by centering Blackness, celebrating Black joy, fostering action against racism, and educating the community about the history of slavery and its lasting effects in the present day.",
         "desc_es": "Malden Juneteenth Inc. es un grupo de líderes comunitarios que crean conciencia y educan a la comunidad en general sobre la historia del feriado Juneteenth, también conocido como Día de la Libertad, Día de la Independencia Negra, Día de la Emancipación o Día del Jubileo. Como la conmemoración nacional más antigua del fin de la esclavitud en los Estados Unidos, corresponde a los afroamericanos y a nuestros aliados recordar el significado de este momento en la historia estadounidense. Este grupo celebra su evento anual Malden Juneteenth para combatir el racismo centrándose en la negritud, celebrando la alegría de los negros, fomentando la acción contra el racismo y educando a la comunidad sobre la historia de la esclavitud y sus efectos duraderos en la actualidad.",
         "desc_pt": "é um grupo de líderes comunitários que conscientizam e educam a comunidade em geral sobre a história do feriado do décimo primeiro mês, também conhecido como Dia da Liberdade, Dia da Independência Negra, Dia da Emancipação ou Dia do Jubileu. Sendo a mais antiga comemoração nacional do fim da escravatura nos Estados Unidos, cabe aos afro-americanos e aos nossos aliados lembrar o significado deste momento na história americana. Este grupo realiza seu evento anual Malden Juneteenth para combater o racismo, centrando a negritude, celebrando a alegria negra, promovendo ações contra o racismo e educando a comunidade sobre a história da escravidão e seus efeitos duradouros nos dias atuais.",
         "desc_zh": "Malden Juneteenth Inc. 是一群社区领袖，他们致力于提高人们的认识并教育更广泛的社区了解六月节假期（也称为自由日、黑人独立日、解放日或禧年日）的历史。作为美国历史最悠久的结束奴隶制的全国性纪念活动，非裔美国人和我们的盟友有责任记住这一时刻在美国历史上的重要性。该组织举办一年一度的马尔登六月节活动，通过以黑人为中心、庆祝黑人欢乐、促进反对种族主义的行动以及教育社区了解奴隶制的历史及其对当今的持久影响来打击种族主义。",
         "desc_ht": "Malden Juneteenth Inc. se yon gwoup lidè kominotè ki kreye konsyans ak edike pi laj kominote a sou istwa Jou Ferye Juneteenth la, ke yo rele tou Jou Libète, Jou Endepandans Nwa, Jou Emansipasyon, oswa Jou Jibile. Kòm pi ansyen komemorasyon nasyonal la fen esklavaj Ozetazini, se pou Afriken Ameriken yo ak alye nou yo sonje siyifikasyon moman sa a nan listwa Ameriken an. Gwoup sa a òganize evènman anyèl Malden Juneteenth li pou konbat rasis nan santre Blackness, selebre lajwa Nwa, ankouraje aksyon kont rasis, ak edike kominote a sou istwa esklavaj la ak efè dirab li nan jounen jodi a.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 127,
         "name": "Malden Lion's Club",
-        "poc": null,
+        "poc": [
+            {
+                "name": "Andy Zeiberg",
+                "title": "President"
+            },
+            {
+                "name": "John Gilermo",
+                "title": "1st Vice President"
+            },
+            {
+                "name": "Brenda Rufo",
+                "title": "Secretary"
+            },
+            {
+                "name": "Forra Yu",
+                "title": "Treasurerer"
+            },
+            {
+                "name": "Dr. Deborah Wayne",
+                "title": "Club Administrator"
+            }
+        ],
         "email": "maldenmalionsclub@gmail.com",
         "phone": null,
-        "website": "https://e-clubhouse.org/sites/malden_ma/index.php",
+        "website": null,
+        "location": "Patrick’s Pub, 40 Lebanon Street, Malden, MA 02148",
+        "meeting_time": "First and Third Wednesdays at 6:30",
         "category": "Community",
-        "desc_en": "Malden Lion’s Club is committed to serving the Malden community and addressing local and global needs.",
-        "desc_es": "Malden Lion's Club está comprometido a servir a la comunidad de Malden y abordar las necesidades locales y globales.",
-        "desc_pt": "O Malden Lion’s Club está comprometido em servir a comunidade de Malden e atender às necessidades locais e globais.",
-        "desc_zh": "马尔登狮子俱乐部致力于服务马尔登社区并满足当地和全球的需求。",
-        "desc_ht": "Malden Lion's Club angaje l pou l sèvi kominote Malden ak pou l adrese bezwen lokal ak mondyal.",
-        "last_updated": "2026-11-14"
+        "desc_en": "90 years of service.",
+        "desc_es": "90 años de servicio.",
+        "desc_pt": "90 anos de serviço.",
+        "desc_zh": "服务90年。",
+        "desc_ht": "90 ane sèvis.",
+        "last_updated": "2026-11-18"
     },
     {
         "id": 128,
         "name": "Malden Neighbors Helping Neighbors",
-        "poc": "Sarah McDonald",
-        "email": [
-            "contact@maldenneighbors.org",
-            "sarahelainemcdonald@gmail.com"
-        ],
-        "phone": "781-428-0789",
-        "website": "https://maldenneighbors.org/",
+        "poc": "Kathi Maio",
+        "email": "contact@maldenneighbors.org",
+        "phone": null,
+        "website": "https://www.facebook.com/share/g/1EuuEFySf8/?mibextid=wwXIfr",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
-        "desc_en": "We are a group of Malden residents dedicated to building a more resilient and caring city. We do this by offering help to meet essential needs.",
-        "desc_es": "Somos un grupo de residentes de Malden dedicados a construir una ciudad más resiliente y solidaria. Hacemos esto ofreciendo ayuda para satisfacer las necesidades esenciales.",
-        "desc_pt": "Somos um grupo de residentes de Malden dedicados a construir uma cidade mais resiliente e solidária. Fazemos isso oferecendo ajuda para atender às necessidades essenciais.",
-        "desc_zh": "我们是一群马尔登居民，致力于建设一个更具弹性和关爱的城市。我们通过提供帮助来满足基本需求来做到这一点。",
-        "desc_ht": "Nou se yon gwoup rezidan Malden ki devwe pou konstwi yon vil ki pi rezistan e ki gen plis swen. Nou fè sa lè nou ofri èd pou satisfè bezwen esansyèl yo.",
-        "last_updated": "2026-11-14"
+        "desc_en": "We are a group of Malden residents dedicated to building a more resilient and caring city. We do this through our Facebook page offering mutual support.",
+        "desc_es": "Somos un grupo de residentes de Malden dedicados a construir una ciudad más resiliente y solidaria. Esto lo hacemos a través de nuestra página de Facebook ofreciendo apoyo mutuo.",
+        "desc_pt": "Somos um grupo de residentes de Malden dedicados a construir uma cidade mais resiliente e solidária. Fazemos isso através da nossa página no Facebook, oferecendo apoio mútuo.",
+        "desc_zh": "我们是一群马尔登居民，致力于建设一个更具弹性和关爱的城市。我们通过 Facebook 页面提供相互支持来做到这一点。",
+        "desc_ht": "Nou se yon gwoup rezidan Malden ki devwe pou konstwi yon vil ki pi rezistan e ki gen plis swen. Nou fè sa atravè paj Facebook nou an ki ofri sipò mityèl.",
+        "last_updated": "2026-11-17"
     },
     {
         "id": 129,
@@ -565,13 +639,15 @@
         ],
         "phone": "781-333-0916",
         "website": null,
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "We felt the Maplewood area was not being used for community events and has many low income families, including those with and without cars.  We want to provide families with fun local activities, hopefully without costs.",
         "desc_es": "Sentimos que el área de Maplewood no se estaba utilizando para eventos comunitarios y tiene muchas familias de bajos ingresos, incluidas aquellas con y sin automóvil.  Queremos ofrecer a las familias actividades locales divertidas, con suerte sin costes.",
         "desc_pt": "Sentimos que a área de Maplewood não estava sendo usada para eventos comunitários e tem muitas famílias de baixa renda, incluindo aquelas com e sem carro.  Queremos proporcionar às famílias atividades locais divertidas, esperançosamente sem custos.",
         "desc_zh": "我们认为 Maplewood 地区没有用于社区活动，并且有许多低收入家庭，包括有车和没有车的家庭。  我们希望为家庭提供有趣的当地活动，希望是免费的。",
         "desc_ht": "Nou te santi zòn Maplewood la pa t ap itilize pou evènman kominotè yo epi li gen anpil fanmi ki gen revni fèb, tankou moun ki gen machin oswa ki pa gen machin.  Nou vle bay fanmi yo amizan aktivite lokal yo, èspere ke san depans.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 130,
@@ -580,13 +656,15 @@
         "email": "Carol.Oakgrove@verizon.net",
         "phone": "781-321-6504",
         "website": null,
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "The Oak Grove Improvement Association (OGIA) is a community-focused organization in Malden, MA, dedicated to improving the quality of life for residents. OGIA works to achieve this by focusing on the Oak Grove Community Building and its surrounding areas, with a primary goal of restoring, reopening, and making the building accessible to all community members. Their efforts include historic preservation, ADA compliance, and landscaping improvements.",
         "desc_es": "La Oak Grove Improvement Association (OGIA) es una organización centrada en la comunidad en Malden, MA, dedicada a mejorar la calidad de vida de los residentes. OGIA trabaja para lograr esto enfocándose en el edificio comunitario de Oak Grove y sus áreas circundantes, con el objetivo principal de restaurar, reabrir y hacer que el edificio sea accesible para todos los miembros de la comunidad. Sus esfuerzos incluyen la preservación histórica, el cumplimiento de la ADA y mejoras de paisajismo.",
         "desc_pt": "A Oak Grove Improvement Association (OGIA) é uma organização focada na comunidade em Malden, MA, dedicada a melhorar a qualidade de vida dos residentes. A OGIA trabalha para conseguir isso, concentrando-se no Edifício Comunitário de Oak Grove e nas áreas circundantes, com o objetivo principal de restaurar, reabrir e tornar o edifício acessível a todos os membros da comunidade. Seus esforços incluem preservação histórica, conformidade com a ADA e melhorias paisagísticas.",
         "desc_zh": "橡树林改善协会 (OGIA) 是位于马萨诸塞州马尔登的一个以社区为中心的组织，致力于改善居民的生活质量。 OGIA 致力于通过重点关注 Oak Grove 社区大楼及其周边地区来实现这一目标，其主要目标是恢复、重新开放并使所有社区成员都能进入该建筑。 他们的努力包括历史保护、美国残疾人法案 (ADA) 合规性和景观美化改善。",
-        "desc_ht": "Oak Grove Improvement Association (OGIA) se yon òganizasyon ki konsantre sou kominote nan Malden, MA, ki dedye a amelyore kalite lavi rezidan yo. OGIA travay pou reyalize sa nan konsantre sou Oak Grove Community Building ak zòn ki antoure li yo, ak yon objektif prensipal retabli, relouvri, epi fè bilding nan aksesib a tout manm kominote a. Efò yo gen ladan prezèvasyon istorik, konfòmite ADA, ak amelyorasyon jaden.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Oak Grove Improvement Association (OGIA) se yon òganizasyon ki konsantre sou kominote nan Malden, MA, ki dedye a amelyore kalite lavi rezidan yo. OGIA travay pou reyalize sa nan konsantre sou Oak Grove Community Building ak zòn ki antoure li yo, ak yon objektif prensipal retabli, relouvri, epi fè bilding nan aksesib a tout manm kominote a. Efò yo genyen ladan yo prezèvasyon istorik, konfòmite ADA, ak amelyorasyon jaden.",
+        "last_updated": null
     },
     {
         "id": 131,
@@ -598,13 +676,15 @@
         ],
         "phone": "781-324-1231",
         "website": "https://bayrd.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "The Adelaide Breed Bayrd Foundation’s charitable giving primarily focuses on providing financial assistance in the form of grants to organizations in and around Malden, as well as scholarships to students that demonstrate a strong academic background.",
         "desc_es": "Las donaciones caritativas de la Fundación Adelaide Breed Bayrd se centran principalmente en brindar asistencia financiera en forma de subvenciones a organizaciones en Malden y sus alrededores, así como becas a estudiantes que demuestren una sólida formación académica.",
         "desc_pt": "As doações de caridade da Adelaide Breed Bayrd Foundation concentram-se principalmente no fornecimento de assistência financeira na forma de subsídios a organizações dentro e ao redor de Malden, bem como bolsas de estudo para estudantes que demonstrem uma sólida formação acadêmica.",
         "desc_zh": "阿德莱德布里德贝德基金会的慈善捐赠主要集中于向马尔登及其周边地区的组织提供赠款形式的经济援助，以及向具有强大学术背景的学生提供奖学金。",
-        "desc_ht": "Donasyon charitab Adelaide Breed Bayrd Foundation la konsantre prensipalman sou bay asistans finansye nan fòm sibvansyon bay òganizasyon nan ak alantou Malden, ansanm ak bous detid pou elèv ki demontre yon background akademik solid.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Donasyon charitab Adelaide Breed Bayrd Foundation konsantre prensipalman sou bay asistans finansye nan fòm sibvansyon bay òganizasyon nan ak alantou Malden, ansanm ak bous detid pou elèv ki demontre yon background akademik solid.",
+        "last_updated": null
     },
     {
         "id": 132,
@@ -613,28 +693,32 @@
         "email": "info@theehcc.org",
         "phone": "857-399-5375",
         "website": "https://theehcc.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
         "desc_en": "EHCC has become an expert on community outreach, advocacy, and the implementation of programs to address socio-economic, cultural, and educational needs. We have also been working to remove the obstacles that have resulted in lack of access to fair, affordable housing, employment, resources, and other necessary services.",
         "desc_es": "EHCC se ha convertido en un experto en extensión comunitaria, promoción e implementación de programas para abordar las necesidades socioeconómicas, culturales y educativas. También hemos estado trabajando para eliminar los obstáculos que han resultado en la falta de acceso a viviendas, empleo, recursos y otros servicios necesarios justos y asequibles.",
         "desc_pt": "A EHCC tornou-se especialista em sensibilização comunitária, advocacia e implementação de programas para responder às necessidades socioeconómicas, culturais e educacionais. Também temos trabalhado para remover os obstáculos que resultaram na falta de acesso a habitação justa e acessível, emprego, recursos e outros serviços necessários.",
         "desc_zh": "EHCC 已成为社区外展、宣传和实施项目以满足社会经济、文化和教育需求方面的专家。我们还一直在努力消除导致无法获得公平、经济适用住房、就业、资源和其他必要服务的障碍。",
-        "desc_ht": "EHCC te vin yon ekspè nan sansibilizasyon kominotè, defans, ak aplikasyon an nan pwogram pou adrese bezwen sosyo-ekonomik, kiltirèl, ak edikasyon. Nou te travay tou pou retire obstak yo ki te lakòz mank aksè a yon lojman jis, abòdab, travay, resous, ak lòt sèvis nesesè.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "EHCC te vin yon ekspè sou sansibilizasyon kominotè, defans, ak aplikasyon an nan pwogram pou adrese bezwen sosyo-ekonomik, kiltirèl, ak edikasyon. Nou te travay tou pou retire obstak yo ki te lakòz mank aksè nan lojman jis, abòdab, travay, resous, ak lòt sèvis nesesè.",
+        "last_updated": null
     },
     {
         "id": 133,
         "name": "Malden Porchfest",
         "poc": "Sarah McDonald",
         "email": "team@maldenporchfest.org",
-        "phone": null,
+        "phone": "614-216-1363",
         "website": "https://maldenporchfest.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Community",
-        "desc_en": "Free day long music festival throughout city",
-        "desc_es": "Festival de música de un día gratuito en toda la ciudad.",
-        "desc_pt": "Festival de música de um dia livre em toda a cidade",
-        "desc_zh": "全城免费全天音乐节",
-        "desc_ht": "Jounen gratis festival mizik nan tout vil la",
-        "last_updated": "2026-11-14"
+        "desc_en": "We plan and facilitate a two-day-long music festival throughout the city, in 2027 it will be 6/12 and 6/13. The event is a celebration of music and community. We’re always looking for more volunteers, hosts and performers.",
+        "desc_es": "Planificamos y facilitamos un festival de música de dos días de duración por toda la ciudad, en 2027 será el 12/6 y 13/6. El evento es una celebración de la música y la comunidad. Siempre estamos buscando más voluntarios, anfitriones y artistas.",
+        "desc_pt": "Planejamos e facilitamos um festival de música de dois dias em toda a cidade, em 2027 será 12/06 e 13/06. O evento é uma celebração da música e da comunidade. Estamos sempre em busca de mais voluntários, anfitriões e artistas.",
+        "desc_zh": "我们计划并推动在全市举办为期两天的音乐节，2027 年的音乐节将于 6 月 12 日和 6 月 13 日举行。该活动是音乐和社区的庆祝活动。我们一直在寻找更多的志愿者、主持人和表演者。",
+        "desc_ht": "Nou planifye ak fasilite yon festival mizik ki dire de jou nan tout vil la, an 2027 li pral 6/12 ak 6/13. Evènman an se yon selebrasyon mizik ak kominote a. Nou toujou ap chèche plis volontè, animatè ak pèfòmè.",
+        "last_updated": "2026-11-17"
     },
     {
         "id": 134,
@@ -646,13 +730,15 @@
         ],
         "phone": "781-538-4626",
         "website": "https://cooperativeforhs.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Disability",
         "desc_en": "The mission of Cooperative for Human Services is to provide programs and services that support community inclusion, personal enrichment and quality of life for individuals with intellectual, developmental and related disabilities and their family members, including residential services, independent living supports, day services, community living supports, advocacy, family support and corporate guardianship services. We strive to meet each person’s dynamic and unique needs through innovation, initiative and leadership.",
         "desc_es": "La misión de Cooperativa de Servicios Humanos es proporcionar programas y servicios que apoyen la inclusión comunitaria, el enriquecimiento personal y la calidad de vida para personas con discapacidades intelectuales, de desarrollo y relacionadas y sus familiares, incluidos servicios residenciales, apoyos para la vida independiente, servicios diurnos, apoyos para la vida comunitaria, defensa, apoyo familiar y servicios de tutela corporativa. Nos esforzamos por satisfacer las necesidades dinámicas y únicas de cada persona a través de la innovación, la iniciativa y el liderazgo.",
         "desc_pt": "A missão da Cooperativa de Serviços Humanos é fornecer programas e serviços que apoiam a inclusão comunitária, o enriquecimento pessoal e a qualidade de vida para indivíduos com deficiência intelectual, de desenvolvimento e relacionadas e seus familiares, incluindo serviços residenciais, apoio à vida independente, serviços diurnos, apoio à vida comunitária, defesa de direitos, apoio à família e serviços de tutela corporativa. Nós nos esforçamos para atender às necessidades dinâmicas e únicas de cada pessoa por meio de inovação, iniciativa e liderança.",
         "desc_zh": "人类服务合作社的使命是为智力、发育和相关残疾人及其家庭成员提供支持社区包容、个人充实和生活质量的计划和服务，包括住宿服务、独立生活支持、日间服务、社区生活支持、宣传、家庭支持和企业监护服务。我们努力通过创新、主动性和领导力来满足每个人动态和独特的需求。",
         "desc_ht": "Misyon Cooperative for Human Services se bay pwogram ak sèvis ki sipòte enklizyon nan kominote a, anrichisman pèsonèl ak kalite lavi pou moun ki gen andikap entelektyèl, devlopman ak ki gen rapò ak manm fanmi yo, tankou sèvis rezidansyèl, sipò lavi endepandan, sèvis lajounen, sipò lavi kominotè, defans, sipò fanmi ak sèvis gadyen antrepriz. Nou fè efò pou satisfè bezwen dinamik ak inik chak moun atravè inovasyon, inisyativ ak lidèchip.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 135,
@@ -664,13 +750,15 @@
         "email": "Ermite1980betterlifeforall@gmail.com",
         "phone": "781-350-8819",
         "website": "http://betterlifefourall.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "Mobile Food Pantry and Summer Food Pantry to Homeless",
         "desc_es": "Despensa de alimentos móvil y despensa de alimentos de verano para personas sin hogar",
-        "desc_pt": "Despensa móvel de alimentos e despensa de verão para moradores de rua",
+        "desc_pt": "Despensa móvel de alimentos e despensa de alimentos de verão para moradores de rua",
         "desc_zh": "移动食品储藏室和无家可归者的夏季食品储藏室",
-        "desc_ht": "Pantry Manje Mobil ak Pantry Manje Ete pou Sanzabri",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Mobile Food Pantry ak Ete Food Pantry pou moun ki san kay",
+        "last_updated": null
     },
     {
         "id": 136,
@@ -679,13 +767,15 @@
         "email": "friendsmaldenpl@gmail.com",
         "phone": null,
         "website": "https://www.friendsofmaldenlibrary.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "The Friends of the Malden Public Library is a community organization intended to assist the Library in realizing its mission. We invite you to join us in helping in this important endeavor through activities such as book sales, book readings and discussions, concerts and art exhibits.",
         "desc_es": "Los Amigos de la Biblioteca Pública de Malden es una organización comunitaria destinada a ayudar a la Biblioteca a realizar su misión. Lo invitamos a unirse a nosotros para ayudar en este importante esfuerzo a través de actividades como venta de libros, lecturas y debates de libros, conciertos y exhibiciones de arte.",
         "desc_pt": "A Biblioteca Pública Amigos da Malden é uma organização comunitária destinada a ajudar a Biblioteca na realização da sua missão. Convidamos você a se juntar a nós para ajudar neste importante empreendimento por meio de atividades como vendas de livros, leituras e discussões de livros, concertos e exposições de arte.",
         "desc_zh": "马尔登公共图书馆之友是一个旨在协助图书馆实现其使命的社区组织。我们邀请您与我们一起通过图书销售、图书阅读和讨论、音乐会和艺术展览等活动来帮助这一重要的努力。",
         "desc_ht": "Friends of the Malden Public Library se yon òganizasyon kominotè ki gen entansyon ede Bibliyotèk la reyalize misyon li. Nou envite w vin jwenn nou nan ede nan efò enpòtan sa a atravè aktivite tankou lavant liv, lekti liv ak diskisyon, konsè ak ekspozisyon atizay.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 137,
@@ -694,31 +784,32 @@
         "email": "gesualdo.mea@gmail.com",
         "phone": "781-249-7464",
         "website": "https://malden.massteacher.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "The Malden Education Association is a union of municipal workers that advances the interests of educators, students, public education, and the public good.",
         "desc_es": "La Asociación de Educación de Malden es un sindicato de trabajadores municipales que promueve los intereses de los educadores, los estudiantes, la educación pública y el bien público.",
         "desc_pt": "A Malden Education Association é um sindicato de trabalhadores municipais que defende os interesses dos educadores, dos estudantes, da educação pública e do bem público.",
-        "desc_zh": "马尔登教育协会是一个由市政工作人员组成的工会，旨在促进教育工作者、学生、公共教育和公共利益的利益。",
+        "desc_zh": "马尔登教育协会是一个市政工人联盟，旨在促进教育工作者、学生、公共教育和公共利益的利益。",
         "desc_ht": "Asosyasyon Edikasyon Malden se yon sendika travayè minisipal ki fè pwomosyon enterè edikatè yo, elèv yo, edikasyon piblik ak byen piblik la.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 138,
         "name": "Malden Reads",
-        "poc": [
-            "Jodie Zalk",
-            "Anne D’Urso-Rose"
-        ],
+        "poc": "Jodie Zalk",
         "email": "maldenreads@gmail.com",
         "phone": null,
         "website": "https://www.maldenreads.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
-        "desc_en": "Malden Reads is a community reading organization run by city leaders and residents in collaboration with the Malden Public Library and Urban Media Arts. Each season, we invite the city of Malden, Massachusetts to read a selected book and participate in a program of events, projects, and community initiatives centered around the themes of the book.",
-        "desc_es": "Malden Reads es una organización de lectura comunitaria dirigida por líderes y residentes de la ciudad en colaboración con la Biblioteca Pública de Malden y Urban Media Arts. Cada temporada, invitamos a la ciudad de Malden, Massachusetts, a leer un libro seleccionado y participar en un programa de eventos, proyectos e iniciativas comunitarias centradas en los temas del libro.",
-        "desc_pt": "Malden Reads é uma organização comunitária de leitura dirigida por líderes municipais e residentes em colaboração com a Biblioteca Pública de Malden e a Urban Media Arts. A cada temporada, convidamos a cidade de Malden, Massachusetts, a ler um livro selecionado e a participar de um programa de eventos, projetos e iniciativas comunitárias centradas nos temas do livro.",
-        "desc_zh": "Malden Reads 是一个由城市领导人和居民与 Malden 公共图书馆和城市媒体艺术合作运营的社区阅读组织。每个季节，我们都会邀请马萨诸塞州马尔登市阅读一本选定的书籍，并参与围绕该书主题的活动、项目和社区倡议计划。",
-        "desc_ht": "Malden Reads se yon òganizasyon lekti kominotè dirije pa lidè vil yo ak rezidan yo an kolaborasyon ak Bibliyotèk Piblik Malden ak Urban Media Arts. Chak sezon, nou envite vil Malden, Massachusetts pou li yon liv chwazi epi patisipe nan yon pwogram evènman, pwojè, ak inisyativ kominotè ki santre sou tèm liv la.",
-        "last_updated": "2026-11-14"
+        "desc_en": "Malden Reads is a community reading program in Malden, MA. Organized by community groups, city leaders, and residents, in collaboration with the Malden Public Library, the program invites the Malden community to read the same book and participate in a series of events related to the book’s themes. The goals of the program are to promote literacy, a love of reading, an appreciation of city resources, and most of all, to build community in the city of Malden.",
+        "desc_es": "Malden Reads es un programa de lectura comunitario en Malden, MA. Organizado por grupos comunitarios, líderes de la ciudad y residentes, en colaboración con la Biblioteca Pública de Malden, el programa invita a la comunidad de Malden a leer el mismo libro y participar en una serie de eventos relacionados con los temas del libro. Los objetivos del programa son promover la alfabetización, el amor por la lectura, la apreciación de los recursos de la ciudad y, sobre todo, construir una comunidad en la ciudad de Malden.",
+        "desc_pt": "Malden Reads é um programa comunitário de leitura em Malden, MA. Organizado por grupos comunitários, líderes municipais e residentes, em colaboração com a Biblioteca Pública de Malden, o programa convida a comunidade de Malden a ler o mesmo livro e a participar numa série de eventos relacionados com os temas do livro. Os objetivos do programa são promover a alfabetização, o amor pela leitura, a valorização dos recursos da cidade e, acima de tudo, construir uma comunidade na cidade de Malden.",
+        "desc_zh": "Malden Reads 是马萨诸塞州马尔登的一个社区阅读计划。该计划由社区团体、城市领导人和居民与马尔登公共图书馆合作组织，邀请马尔登社区阅读同一本书并参加与该书主题相关的一系列活动。该计划的目标是提高识字率、热爱阅读、欣赏城市资源，最重要的是在马尔登市建立社区。",
+        "desc_ht": "Malden Reads se yon pwogram lekti kominotè nan Malden, MA. Òganize pa gwoup kominotè, lidè vil yo, ak rezidan yo, an kolaborasyon ak Bibliyotèk Piblik Malden, pwogram nan envite kominote Malden pou li menm liv la epi patisipe nan yon seri evènman ki gen rapò ak tèm liv la. Objektif pwogram nan se ankouraje alfabetizasyon, renmen lekti, yon apresyasyon resous vil la, ak pi plis, bati kominote nan vil Malden.",
+        "last_updated": "2026-11-17"
     },
     {
         "id": 139,
@@ -730,13 +821,15 @@
         ],
         "phone": null,
         "website": "https://redthreadwomen.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "We are a group of women from diverse corners of the world, ranging from Europe to Africa, from Asia to Latin America. We represent former international students, immigrants, and first generation Americans who have benefitted tremendously from the academic and professional support we have received. Now, we are eager to extend mentorship and scholarship support to women who draw strength from a rich, multicultural identity and who embody a spirit of international leadership.",
         "desc_es": "Somos un grupo de mujeres de diversos rincones del mundo, desde Europa hasta África, desde Asia hasta América Latina. Representamos a ex estudiantes internacionales, inmigrantes y estadounidenses de primera generación que se han beneficiado enormemente del apoyo académico y profesional que hemos recibido. Ahora, estamos deseosos de ampliar el apoyo de tutorías y becas a mujeres que obtienen fortaleza de una identidad rica y multicultural y que encarnan un espíritu de liderazgo internacional.",
         "desc_pt": "Somos um grupo de mulheres de diversos cantos do mundo, da Europa à África, da Ásia à América Latina. Representamos ex-estudantes internacionais, imigrantes e norte-americanos de primeira geração que se beneficiaram enormemente do apoio acadêmico e profissional que recebemos. Agora, estamos ansiosos por estender a orientação e o apoio a bolsas de estudo a mulheres que extraem força de uma identidade rica e multicultural e que incorporam um espírito de liderança internacional.",
         "desc_zh": "我们是一群来自世界不同角落的女性，从欧洲到非洲，从亚洲到拉丁美洲。我们代表前国际学生、移民和第一代美国人，他们从我们获得的学术和专业支持中受益匪浅。现在，我们渴望向那些从丰富的多元文化身份中汲取力量并体现国际领导精神的女性提供指导和奖学金支持。",
         "desc_ht": "Nou se yon gwoup fanm ki soti nan divès kwen nan mond lan, sòti nan Ewòp jiska Lafrik, soti nan Azi nan Amerik Latin nan. Nou reprezante ansyen elèv entènasyonal, imigran, ak premye jenerasyon Ameriken ki te benefisye anpil nan sipò akademik ak pwofesyonèl nou te resevwa. Koulye a, nou anvi pwolonje konsèy ak sipò bous pou fanm ki tire fòs nan yon idantite rich, miltikiltirèl epi ki enkòpore yon lespri lidèchip entènasyonal.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 140,
@@ -745,13 +838,15 @@
         "email": "info@thebostonbridge.com",
         "phone": "774-274-2397",
         "website": "https://www.thebostonbridge.com/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "We all know there is more to living in a foreign country than just learning a language: that’s where we come in. Our goal is to help you in your journey to learning what it’s like to live in the United States. As you explore American culture, we're there for you!",
         "desc_es": "Todos sabemos que vivir en un país extranjero implica más que simplemente aprender un idioma: ahí es donde entramos nosotros. Nuestro objetivo es ayudarlo en su viaje para aprender cómo es vivir en los Estados Unidos. Mientras exploras la cultura estadounidense, ¡estamos ahí para ayudarte!",
         "desc_pt": "Todos nós sabemos que viver em um país estrangeiro é mais do que apenas aprender um idioma: é aí que entramos. Nosso objetivo é ajudá-lo em sua jornada para aprender como é viver nos Estados Unidos. Enquanto você explora a cultura americana, estamos ao seu lado!",
         "desc_zh": "我们都知道，在国外生活不仅仅是学习语言：这就是我们的用武之地。我们的目标是帮助您了解在美国的生活。当您探索美国文化时，我们随时为您服务！",
         "desc_ht": "Nou tout konnen gen plis nan k ap viv nan yon peyi etranje pase jis aprann yon lang: se la nou antre nan. Objektif nou se ede w nan vwayaj ou nan aprann kisa li ye tankou viv Ozetazini. Pandan w ap eksplore kilti Ameriken an, nou la pou ou!",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 141,
@@ -763,13 +858,15 @@
         "email": "info@ilctr.org",
         "phone": "781-322-9777",
         "website": "https://www.ilctr.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "The Immigrant Learning Center (The ILC) offers free, in-person English classes for adult immigrants and refugees. Classes range from beginning literacy to high intermediate English and help students build the language skills they need for everyday life, work and further education.\r\nAll classes are held in person. Morning classes meet Monday through Friday, 9:00–11:30 a.m. Afternoon classes meet Monday through Thursday, 12:00–3:00 p.m.\r\nInterested students are placed on a waiting list, and enrollment is based on class availability.\r\nThe ILC also offers citizenship preparation, digital literacy instruction, career advising, and family literacy programming. Students receive support in pursuing their educational and employment goals, as well as accessing community resources and services.",
-        "desc_es": "El Centro de Aprendizaje para Inmigrantes (ILC) ofrece clases de inglés gratuitas y presenciales para inmigrantes y refugiados adultos. Las clases van desde alfabetización inicial hasta inglés intermedio alto y ayudan a los estudiantes a desarrollar las habilidades lingüísticas que necesitan para la vida cotidiana, el trabajo y la educación superior.\r\nTodas las clases se imparten de forma presencial. Las clases de la mañana se imparten de lunes a viernes, de 9:00 a 11:30 a. m. Las clases de la tarde se imparten de lunes a jueves, de 12:00 a 3:00 p. m.\r\nLos estudiantes interesados ​​se colocan en una lista de espera y la inscripción se basa en la disponibilidad de clases.\r\nLa ILC también ofrece preparación para la ciudadanía, instrucción en alfabetización digital, asesoramiento profesional y programación de alfabetización familiar. Los estudiantes reciben apoyo para alcanzar sus objetivos educativos y laborales, así como para acceder a recursos y servicios comunitarios.",
+        "desc_es": "El Centro de Aprendizaje para Inmigrantes (The ILC) ofrece clases de inglés gratuitas y presenciales para inmigrantes y refugiados adultos. Las clases van desde alfabetización inicial hasta inglés intermedio alto y ayudan a los estudiantes a desarrollar las habilidades lingüísticas que necesitan para la vida cotidiana, el trabajo y la educación superior.\r\nTodas las clases se imparten de forma presencial. Las clases de la mañana se imparten de lunes a viernes, de 9:00 a 11:30 a. m. Las clases de la tarde se imparten de lunes a jueves, de 12:00 a 3:00 p. m.\r\nLos estudiantes interesados ​​se colocan en una lista de espera y la inscripción se basa en la disponibilidad de clases.\r\nLa ILC también ofrece preparación para la ciudadanía, instrucción en alfabetización digital, asesoramiento profesional y programación de alfabetización familiar. Los estudiantes reciben apoyo para alcanzar sus objetivos educativos y laborales, así como para acceder a recursos y servicios comunitarios.",
         "desc_pt": "O Immigrant Learning Center (The ILC) oferece aulas de inglês gratuitas e presenciais para imigrantes adultos e refugiados. As aulas vão desde a alfabetização inicial até o inglês intermediário e ajudam os alunos a desenvolver as habilidades linguísticas necessárias para a vida cotidiana, o trabalho e a educação continuada.\r\nTodas as aulas são ministradas presencialmente. As aulas da manhã acontecem de segunda a sexta, das 9h00 às 11h30. As aulas da tarde acontecem de segunda a quinta, das 12h00 às 15h00.\r\nOs alunos interessados ​​ficam em lista de espera e a matrícula é feita de acordo com a disponibilidade das turmas.\r\nO ILC também oferece preparação para a cidadania, instrução em alfabetização digital, aconselhamento profissional e programação de alfabetização familiar. Os alunos recebem apoio na prossecução dos seus objetivos educacionais e de emprego, bem como no acesso a recursos e serviços comunitários.",
-        "desc_zh": "移民学习中心 (The ILC) 为成年移民和难民提供免费的面对面英语课程。课程范围从初级识字到高中级英语，帮助学生培养日常生活、工作和继续教育所需的语言技能。\r\n所有课程均亲自授课。上午课程周一至周五上午 9:00–11:30 下午课程周一至周四中午 12:00–3:00\r\n有兴趣的学生会被列入候补名单，注册取决于班级的可用性。\r\nILC 还提供公民身份准备、数字素养指导、职业咨询和家庭素养规划。学生在追求教育和就业目标以及获取社区资源和服务方面获得支持。",
+        "desc_zh": "移民学习中心 (The ILC) 为成年移民和难民提供免费的面对面英语课程。课程范围从初级识字到高中级英语，帮助学生培养日常生活、工作和继续教育所需的语言技能。\r\n所有课程均亲自授课。上午课程周一至周五上午 9:00–11:30 下午课程周一至周四中午 12:00–3:00\r\n有兴趣的学生被列入候补名单，入学根据班级情况而定。\r\nILC 还提供公民身份准备、数字素养指导、职业咨询和家庭素养规划。学生在追求教育和就业目标以及获取社区资源和服务方面获得支持。",
         "desc_ht": "Sant Aprantisaj Imigran yo (ILC) ofri kou angle gratis an pèsòn pou imigran adilt ak refijye yo. Klas yo varye soti nan kòmansman alfabetizasyon pou rive nan yon nivo segondè entèmedyè angle epi ede elèv yo devlope ladrès lang yo bezwen pou lavi chak jou, travay ak edikasyon siperyè.\r\nTout klas yo fèt an pèsòn. Klas maten yo rankontre lendi jiska vandredi, 9:00–11:30 a.m. Klas apremidi yo rankontre lendi jiska jedi, 12:00–3:00 p.m.\r\nYo mete elèv ki enterese yo sou yon lis datant, epi enskripsyon an baze sou disponiblite klas la.\r\nILC ofri tou preparasyon pou sitwayènte, ansèyman alfabetizasyon dijital, konsèy sou karyè, ak pwogram alfabetizasyon familyal. Elèv yo resevwa sipò nan pouswiv objektif edikasyonèl ak travay yo, ansanm ak aksè nan resous ak sèvis kominotè yo.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-09"
     },
     {
         "id": 142,
@@ -781,13 +878,15 @@
         "email": "tina.hein@aecom.com",
         "phone": "617-371-4428",
         "website": "https://www.mass.gov/safe-routes-to-school",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "The program works to increase safe walking, biking, and rolling among elementary, middle, and high school students by using a collaborative, community-focused approach that bridges the gap between health and transportation.",
         "desc_es": "El programa trabaja para aumentar la seguridad al caminar, andar en bicicleta y rodar entre los estudiantes de escuelas primarias, intermedias y secundarias mediante el uso de un enfoque colaborativo y centrado en la comunidad que cierra la brecha entre la salud y el transporte.",
         "desc_pt": "O programa trabalha para aumentar a segurança ao andar, andar de bicicleta e andar de bicicleta entre alunos do ensino fundamental, médio e médio, usando uma abordagem colaborativa e focada na comunidade que preenche a lacuna entre saúde e transporte.",
         "desc_zh": "该计划致力于通过采用协作、以社区为中心的方法，弥合健康和交通之间的差距，提高小学生、初中生和高中生的安全步行、骑自行车和滚动。",
         "desc_ht": "Pwogram nan travay pou ogmante mache, monte bisiklèt, ak woule san danje pami elèv lekòl primè, mwayen ak segondè yo lè l sèvi avèk yon apwòch kolaboratif, ki konsantre sou kominote a ki fè pon ki genyen ant sante ak transpò.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 143,
@@ -799,13 +898,15 @@
         "email": "cjoseph@alray.org",
         "phone": null,
         "website": "https://alray.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Education",
         "desc_en": "Through mentoring and financial support, we give promising graduates of Boston Public Schools a second chance at a college education, assisting them in overcoming hurdles to earn their degree and become stronger contributors to the Greater Boston community.",
         "desc_es": "A través de tutoría y apoyo financiero, brindamos a los graduados prometedores de las Escuelas Públicas de Boston una segunda oportunidad de obtener una educación universitaria, ayudándolos a superar los obstáculos para obtener su título y convertirse en mayores contribuyentes a la comunidad del Gran Boston.",
         "desc_pt": "Através de orientação e apoio financeiro, oferecemos aos graduados promissores das Escolas Públicas de Boston uma segunda chance de obter educação universitária, ajudando-os a superar obstáculos para obter seu diploma e se tornarem contribuidores mais fortes para a comunidade da Grande Boston.",
         "desc_zh": "通过指导和财政支持，我们为波士顿公立学校有前途的毕业生提供第二次接受大学教育的机会，帮助他们克服障碍，获得学位，并成为大波士顿社区更强大的贡献者。",
         "desc_ht": "Atravè konsèy ak sipò finansye, nou bay gradye pwomès nan Lekòl Piblik Boston yon dezyèm chans nan yon edikasyon kolèj, ede yo nan simonte obstak yo jwenn diplòm yo epi vin pi fò kontribye nan kominote Greater Boston.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 144,
@@ -820,13 +921,15 @@
         ],
         "phone": "781-397-7144",
         "website": "https://www.cityofmalden.org/250/Senior-Center",
+        "location": null,
+        "meeting_time": null,
         "category": "Elder Care",
         "desc_en": "The Malden Senior Community Center serves people aged 60+ from the City of Malden and its surrounding communities. We strive to provide programs and services that: stimulate your mind, keep you active, and lift your spirit. Socialization is the best medicine!",
         "desc_es": "El Centro Comunitario para Personas Mayores de Malden atiende a personas mayores de 60 años de la ciudad de Malden y sus comunidades circundantes. Nos esforzamos por brindar programas y servicios que: estimulen su mente, lo mantengan activo y levanten su espíritu. ¡La socialización es la mejor medicina!",
         "desc_pt": "O Malden Senior Community Centre atende pessoas com mais de 60 anos da cidade de Malden e comunidades vizinhas. Nós nos esforçamos para oferecer programas e serviços que: estimulem sua mente, mantenham você ativo e elevem seu espírito. Socializar é o melhor remédio!",
         "desc_zh": "马尔登老年人社区中心为马尔登市及其周边社区的 60 岁以上老年人提供服务。我们努力提供能够：激发您的思维、让您保持活力、提升您的精神的计划和服务。社交是最好的良药！",
         "desc_ht": "Sant Kominotè Malden pou granmoun aje sèvi moun ki gen laj 60+ ki soti nan vil Malden ak kominote ki antoure li yo. Nou fè efò pou bay pwogram ak sèvis ki: ankouraje lespri ou, kenbe ou aktif, ak leve lespri ou. Sosyalizasyon se pi bon medikaman!",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 145,
@@ -838,28 +941,32 @@
         ],
         "phone": "(781)324-7705 x203",
         "website": "https://www.mves.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Elder Care",
         "desc_en": "MVAS provides services to older adults and persons with disabilities.  There are a number of services provided by MVES including the State Home Care program for older adults over 60 or under 60 if they have a diagnosis of Alzheimer's or dementia, Family Care Giver Support, Options Counseling, Home Delivered Meals and many other services.",
-        "desc_es": "MVAS brinda servicios a adultos mayores y personas con discapacidad.  Hay una serie de servicios proporcionados por MVES, incluido el programa estatal de atención domiciliaria para adultos mayores mayores de 60 años o menores de 60 años si tienen un diagnóstico de Alzheimer o demencia, apoyo para proveedores de atención familiar, asesoramiento sobre opciones, entrega de comidas a domicilio y muchos otros servicios.",
+        "desc_es": "MVAS brinda servicios a adultos mayores y personas con discapacidad.  Hay una serie de servicios proporcionados por MVES, incluido el programa estatal de atención domiciliaria para adultos mayores mayores de 60 años o menores de 60 años si tienen un diagnóstico de Alzheimer o demencia, apoyo para cuidadores familiares, asesoramiento sobre opciones, entrega de comidas a domicilio y muchos otros servicios.",
         "desc_pt": "MVAS presta serviços a idosos e pessoas com deficiência.  Há uma série de serviços prestados pelo MVES, incluindo o programa estadual de assistência domiciliar para idosos com mais de 60 anos ou menos de 60 anos se tiverem diagnóstico de Alzheimer ou demência, apoio ao cuidador familiar, aconselhamento de opções, refeições entregues em casa e muitos outros serviços.",
         "desc_zh": "MVAS 为老年人和残疾人提供服务。  MVES 提供多种服务，包括针对 60 岁以上或 60 岁以下老年人（如果被诊断患有阿尔茨海默氏症或痴呆症）的州家庭护理计划、家庭护理人员支持、选择咨询、家庭送餐和许多其他服务。",
         "desc_ht": "MVAS bay sèvis pou granmoun aje ak moun ki gen andikap.  Genyen yon kantite sèvis MVES ki ofri tankou pwogram Swen Domicile Eta a pou granmoun aje ki gen plis pase 60 oswa ki poko gen 60 an si yo gen yon dyagnostik alzayme oswa demans, Sipò pou moun k ap bay swen pou fanmi, Konsèy Opsyon, Manje Livre nan Kay ak anpil lòt sèvis.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-10"
     },
     {
         "id": 146,
         "name": "Mass Senior Action",
         "poc": "Jake Taber",
         "email": "Jake@masssenioraction.org",
-        "phone": "617-637-7067",
+        "phone": "781-864-2596",
         "website": "https://www.masssenioraction.org/, https://www.masenioraction.org/",
+        "location": null,
+        "meeting_time": "4th Wednesday of the month, 1:30 pm from January through June.",
         "category": "Elder Care",
-        "desc_en": "Advocacy for seniors and others in healthcare, housing, transportation, and others.",
-        "desc_es": "Defensa de las personas mayores y otras personas en atención médica, vivienda, transporte y otros.",
-        "desc_pt": "Defesa de idosos e outras pessoas em saúde, habitação, transporte e outros.",
-        "desc_zh": "在医疗保健、住房、交通等方面为老年人和其他人进行宣传。",
-        "desc_ht": "Defans pou granmoun aje ak lòt moun nan swen sante, lojman, transpò, ak lòt moun.",
-        "last_updated": "2026-11-14"
+        "desc_en": "Advocacy for seniors and others in healthcare, housing, transportation, and others. Call for more information.",
+        "desc_es": "Defensa de las personas mayores y otras personas en atención médica, vivienda, transporte y otros. Llame para más información.",
+        "desc_pt": "Defesa de idosos e outras pessoas em saúde, habitação, transporte e outros. Ligue para mais informações.",
+        "desc_zh": "在医疗保健、住房、交通等方面为老年人和其他人进行宣传。致电了解更多信息。",
+        "desc_ht": "Defans pou granmoun aje ak lòt moun nan swen sante, lojman, transpò, ak lòt moun. Rele pou plis enfòmasyon.",
+        "last_updated": "2026-11-16"
     },
     {
         "id": 147,
@@ -868,13 +975,15 @@
         "email": "rescuemaldenraptors@gmail.com",
         "phone": null,
         "website": "https://www.facebook.com/groups/rescuemaldenraptors/",
-        "category": "Environment",
+        "location": null,
+        "meeting_time": null,
+        "category": "Environmental",
         "desc_en": "We are an independent group of community members working to protect Malden’s wildlife and pets from dangerous and ineffective rat poisons known as SGARs.",
         "desc_es": "Somos un grupo independiente de miembros de la comunidad que trabajamos para proteger la vida silvestre y las mascotas de Malden de los peligrosos e ineficaces venenos para ratas conocidos como SGAR.",
         "desc_pt": "Somos um grupo independente de membros da comunidade que trabalha para proteger a vida selvagem e os animais de estimação de Malden contra venenos de rato perigosos e ineficazes, conhecidos como SGARs.",
         "desc_zh": "我们是一个由社区成员组成的独立团体，致力于保护马尔登的野生动物和宠物免受危险且无效的老鼠药（称为 SGAR）的侵害。",
         "desc_ht": "Nou se yon gwoup endepandan manm kominotè k ap travay pou pwoteje bèt sovaj ak bèt kay Malden kont pwazon rat danjere e ki pa efikas ke yo rele SGAR.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 148,
@@ -883,13 +992,15 @@
         "email": "dr.jtruong@gmail.com",
         "phone": null,
         "website": "https://maldengrows.wixsite.com/malden-grows",
-        "category": "Environment",
+        "location": null,
+        "meeting_time": null,
+        "category": "Environmental",
         "desc_en": "Malden Grows is a place where Maldonians can share seeds, cuttings, and plant knowledge.",
         "desc_es": "Malden Grows es un lugar donde los habitantes de Maldon pueden compartir semillas, esquejes y conocimientos sobre plantas.",
         "desc_pt": "Malden Grows é um lugar onde os maldonianos podem compartilhar sementes, mudas e conhecimentos sobre plantas.",
         "desc_zh": "Malden Grows 是马尔登人分享种子、插条和植物知识的地方。",
         "desc_ht": "Malden Grows se yon plas kote Maldonyen yo ka pataje grenn, koupe, ak konesans plant.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 149,
@@ -905,13 +1016,15 @@
         ],
         "phone": "617-257-2647",
         "website": "https://www.facebook.com/profile.php?id=100077297952898",
+        "location": null,
+        "meeting_time": null,
         "category": "Environmental",
         "desc_en": "Park stewardship, celebrating and learning about urban green spaces, advocating for safe and healthy grass field, environmental justice to remove lead soil.",
         "desc_es": "Administración de parques, celebración y aprendizaje sobre espacios verdes urbanos, defensa de campos de césped seguros y saludables, justicia ambiental para eliminar el suelo con plomo.",
         "desc_pt": "Administração de parques, celebrando e aprendendo sobre espaços verdes urbanos, defendendo campos gramados seguros e saudáveis, justiça ambiental para remover solo com chumbo.",
         "desc_zh": "公园管理、庆祝和了解城市绿地、倡导安全健康的草地、消除铅土壤的环境正义。",
         "desc_ht": "Intendans pak, selebre ak aprann sou espas vèt iben yo, defann jaden zèb ki an sekirite ak an sante, jistis anviwònman an pou retire tè plon.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 150,
@@ -920,13 +1033,15 @@
         "email": "friendsofthemaldenriver@gmail.com",
         "phone": "617-460-6080",
         "website": "https://maldenriver.wordpress.com/",
+        "location": null,
+        "meeting_time": null,
         "category": "Environmental",
         "desc_en": "Malden River Access and Preservation; environmental protection/advocacy; environmental justice issues",
         "desc_es": "Acceso y preservación del río Malden; protección/defensa ambiental; cuestiones de justicia ambiental",
         "desc_pt": "Acesso e Preservação do Rio Malden; proteção/defesa ambiental; questões de justiça ambiental",
         "desc_zh": "马尔登河通道和保护；环境保护/宣传；环境正义问题",
         "desc_ht": "Aksè ak Konsèvasyon Rivyè Malden; pwoteksyon/defann anviwònman an; pwoblèm jistis anviwònman an",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 151,
@@ -938,13 +1053,15 @@
         "email": "friends@fells.org",
         "phone": "781-662-2340",
         "website": "https://www.friendsofthefells.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Environmental",
         "desc_en": "Friends of the Middlesex Fells Reservation promotes the conservation, appreciation, and sustainable enjoyment of the Fells Reservation through habitat restoration, trail maintenance, volunteer opportunities, summer camp, and free guided outings.",
         "desc_es": "Friends of the Middlesex Fells Reservation promueve la conservación, la apreciación y el disfrute sostenible de la Reserva Fells a través de la restauración del hábitat, el mantenimiento de senderos, oportunidades de voluntariado, campamentos de verano y salidas guiadas gratuitas.",
         "desc_pt": "A Reserva Friends of the Middlesex Fells promove a conservação, valorização e aproveitamento sustentável da Reserva Fells por meio da restauração de habitat, manutenção de trilhas, oportunidades de voluntariado, acampamento de verão e passeios guiados gratuitos.",
         "desc_zh": "米德尔塞克斯荒原保护区之友通过栖息地恢复、步道维护、志愿者机会、夏令营和免费导游郊游，促进荒原保护区的保护、欣赏和可持续享受。",
-        "desc_ht": "Friends of the Middlesex Fells Reservation ankouraje konsèvasyon, apresyasyon, ak plezi dirab nan Fells Reservation atravè restorasyon abita, antretyen santye, opòtinite volontè, kan ete, ak pwomnad gratis gide.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Friends of the Middlesex Fells Reservation ankouraje konsèvasyon, apresyasyon, ak plezi dirab nan Fells Reservation atravè restorasyon abita, antretyen santye, opòtinite volontè, kan ete, ak pwomnad gide gratis.",
+        "last_updated": "2026-11-10"
     },
     {
         "id": 152,
@@ -953,13 +1070,15 @@
         "email": "speakup@maldencanopycollective.com",
         "phone": null,
         "website": "https://www.facebook.com/maldenCanopyCollective",
+        "location": null,
+        "meeting_time": null,
         "category": "Environmental",
         "desc_en": "A dedicated group of citizens who believe Malden MA needs to embrace trees and the urban forest!",
         "desc_es": "¡Un grupo dedicado de ciudadanos que creen que Malden MA necesita abrazar los árboles y el bosque urbano!",
         "desc_pt": "Um grupo dedicado de cidadãos que acreditam que Malden MA precisa abraçar as árvores e a floresta urbana!",
         "desc_zh": "这是一群热心的公民，他们相信马萨诸塞州马尔登需要拥抱树木和城市森林！",
         "desc_ht": "Yon gwoup sitwayen devwe ki kwè Malden MA bezwen anbrase pye bwa ak forè iben an!",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 153,
@@ -968,13 +1087,15 @@
         "email": "Contact through website",
         "phone": null,
         "website": "https://www.maldenriverworks.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Environmental",
         "desc_en": "The objective of the Malden River Works project is to bring together a new coalition of community leaders of color, environmental advocates, and government stakeholders in action to achieve a common goal: to create a climate resilient waterfront park for all on the Malden River.",
         "desc_es": "El objetivo del proyecto Malden River Works es reunir a una nueva coalición de líderes comunitarios de color, defensores del medio ambiente y partes interesadas del gobierno en acción para lograr un objetivo común: crear un parque costero resiliente al clima para todos en el río Malden.",
         "desc_pt": "O objectivo do projecto Malden River Works é reunir uma nova coligação de líderes comunitários de cor, defensores ambientais e partes interessadas do governo em acção para alcançar um objectivo comum: criar um parque à beira-mar resiliente ao clima para todos no Rio Malden.",
         "desc_zh": "马尔登河工程项目的目标是将有色人种社区领袖、环保倡导者和政府利益相关者组成的新联盟聚集在一起，采取行动以实现一个共同目标：为马尔登河上的所有人创建一个气候适应型海滨公园。",
         "desc_ht": "Objektif pwojè Malden River Works se pou rasanble yon nouvo kowalisyon lidè koulè kominotè, defansè anviwònman yo, ak moun ki gen enterè gouvènman an nan aksyon pou reyalize yon objektif komen: kreye yon pak bò dlo ki rezistan nan klima pou tout moun sou Malden River.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 154,
@@ -983,13 +1104,15 @@
         "email": "contact@mysticriver.org",
         "phone": "617-865-6580",
         "website": "https://mysticriver.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Environmental",
         "desc_en": "The Mystic River Watershed Association builds solutions so that all people across the watershed, no matter who you are or where you live, have safe and easy access to nature and a healthy environment. MyRWA is rooted in science and the understanding of environmental injustices. We believe access to information and opportunities to learn about the natural world empower us all to work together for a better future in the Mystic.",
         "desc_es": "La Mystic River Watershed Association crea soluciones para que todas las personas en la cuenca, sin importar quién sea o dónde viva, tengan acceso fácil y seguro a la naturaleza y a un medio ambiente saludable. MyRWA tiene sus raíces en la ciencia y la comprensión de las injusticias ambientales. Creemos que el acceso a la información y las oportunidades para aprender sobre el mundo natural nos permiten a todos trabajar juntos por un futuro mejor en Mystic.",
         "desc_pt": "A Mystic River Watershed Association cria soluções para que todas as pessoas na bacia hidrográfica, não importa quem você seja ou onde viva, tenham acesso fácil e seguro à natureza e a um ambiente saudável. MyRWA está enraizado na ciência e na compreensão das injustiças ambientais. Acreditamos que o acesso à informação e às oportunidades de aprender sobre o mundo natural nos capacita a trabalhar juntos para um futuro melhor no Mystic.",
         "desc_zh": "神秘河流域协会构建解决方案，使流域内的所有人，无论您是谁或居住在哪里，都能安全、轻松地接触大自然和健康的环境。 MyRWA 植根于科学和对环境不公正的理解。我们相信，获得信息和了解自然世界的机会使我们所有人能够共同努力，创造神秘岛更美好的未来。",
         "desc_ht": "Mystic River Watershed Association bati solisyon pou tout moun atravè basen vèsan an, kèlkeswa ki moun ou ye oswa kote w ap viv, gen aksè fasil epi san danje nan lanati ak yon anviwonman ki an sante. MyRWA anrasinen nan syans ak konpreyansyon yo genyen sou enjistis anviwònman an. Nou kwè aksè a enfòmasyon ak opòtinite pou aprann sou mond natirèl la pèmèt nou tout travay ansanm pou yon pi bon avni nan Mystic la.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-10"
     },
     {
         "id": 155,
@@ -998,13 +1121,15 @@
         "email": "info@pinebanks.org",
         "phone": "781-324-0822",
         "website": "https://www.pinebanks.org/about/foundation/",
+        "location": null,
+        "meeting_time": null,
         "category": "Environmental",
         "desc_en": "Former Mayor Elisha S. Converse left a 107.5 acre estate to the cities of Melrose and Malden in 1905 to be jointly used “forever as a public park” and managed by a nonprofit corporation comprised of a seven-member board of trustees from the two cities and a descendant of the Converse family. The will also stipulated that both cities must share equally in the cost of maintaining Pine Banks Park.",
         "desc_es": "El ex alcalde Elisha S. Converse dejó una propiedad de 107,5 acres a las ciudades de Melrose y Malden en 1905 para que la usaran conjuntamente “para siempre como parque público” y la administrara una corporación sin fines de lucro compuesta por una junta directiva de siete miembros de las dos ciudades y un descendiente de la familia Converse. El testamento también estipuló que ambas ciudades deben compartir equitativamente el costo de mantenimiento del Parque Pine Banks.",
         "desc_pt": "O ex-prefeito Elisha S. Converse deixou uma propriedade de 107,5 acres para as cidades de Melrose e Malden em 1905 para ser usada conjuntamente “para sempre como um parque público” e administrada por uma corporação sem fins lucrativos composta por um conselho de administração de sete membros das duas cidades e um descendente da família Converse. O testamento também estipulou que ambas as cidades devem dividir igualmente os custos de manutenção do Pine Banks Park.",
         "desc_zh": "1905 年，前市长 Elisha S. Converse 将一块 107.5 英亩的庄园留给梅尔罗斯市和马尔登市，“永远作为公园”共同使用，并由一家非营利公司管理，该公司由来自两座城市的七名董事会成员和康弗斯家族的后裔组成。遗嘱还规定，两个城市必须平均分担松树银行公园的维护费用。",
         "desc_ht": "Ansyen Majistra Elisha S. Converse te kite yon byen 107.5 acre nan vil Melrose ak Malden an 1905 pou yo te itilize ansanm \"pou tout tan kòm yon pak piblik\" epi jere pa yon sosyete san bi likratif ki gen ladan yon konsèy administratè sèt manm ki soti nan de vil yo ak yon desandan fanmi Converse. Volontè a tou prevwa ke tou de vil yo dwe pataje egalman nan depans pou kenbe Pine Banks Park.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 156,
@@ -1019,6 +1144,8 @@
         ],
         "phone": "781-605-3711",
         "website": "https://online.mapflc.com/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Family",
             "Education"
@@ -1028,7 +1155,7 @@
         "desc_pt": "Aprendizagem e cuidados fora da escola, com especialização em música, arte e programação, incluindo atividades extracurriculares, oficinas de verão e aulas/aulas",
         "desc_zh": "课外时间学习和护理，专门从事音乐、艺术和编程，包括课后、暑期研讨会和课程/课程",
         "desc_ht": "Aprann ak swen andeyò lekòl, ki espesyalize nan mizik, atizay, ak pwogramasyon, ki gen ladan apre lekòl, atelye ete, ak klas/leson.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 157,
@@ -1037,16 +1164,18 @@
         "email": "junioraidassoc@gmail.com",
         "phone": null,
         "website": "https://www.facebook.com/JrAidAssocofMalden/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Family",
             "Women's Issues"
         ],
         "desc_en": "Junior Aid Association is dedicated to providing grants every 2 years to support a variety of non-profit programs in and around the Malden area. Our primary focus is needs of women, children and health-related issues, with the goal making a meaningful impact on lives of those in need.",
         "desc_es": "Junior Aid Association se dedica a proporcionar subvenciones cada 2 años para apoyar una variedad de programas sin fines de lucro en el área de Malden y sus alrededores. Nuestro enfoque principal son las necesidades de las mujeres, los niños y los problemas relacionados con la salud, con el objetivo de tener un impacto significativo en las vidas de los necesitados.",
-        "desc_pt": "A Junior Aid Association se dedica a fornecer subsídios a cada 2 anos para apoiar uma variedade de programas sem fins lucrativos na área de Malden e arredores. Nosso foco principal são as necessidades das mulheres, crianças e questões relacionadas à saúde, com o objetivo de causar um impacto significativo na vida das pessoas necessitadas.",
+        "desc_pt": "A Junior Aid Association dedica-se a fornecer subsídios a cada 2 anos para apoiar uma variedade de programas sem fins lucrativos dentro e ao redor da área de Malden. Nosso foco principal são as necessidades das mulheres, crianças e questões relacionadas à saúde, com o objetivo de causar um impacto significativo na vida das pessoas necessitadas.",
         "desc_zh": "青少年援助协会致力于每两年提供一次赠款，以支持马尔登地区及其周边地区的各种非营利项目。我们的首要关注点是妇女、儿童的需求和健康相关问题，目标是对有需要的人的生活产生有意义的影响。",
-        "desc_ht": "Junior Aid Association dedye a bay sibvansyon chak 2 zan pou sipòte yon varyete pwogram san bi likratif nan ak alantou zòn Malden. Nou konsantre prensipalman se bezwen fanm, timoun ak pwoblèm ki gen rapò ak sante, ak objektif la fè yon enpak siyifikatif sou lavi moun ki nan bezwen.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Junior Aid Association dedye a bay sibvansyon chak 2 zan pou sipòte yon varyete pwogram san bi likratif nan ak alantou zòn nan Malden. Konsantre prensipal nou an se bezwen fanm, timoun ak pwoblèm ki gen rapò ak sante, ak objektif la fè yon enpak siyifikatif sou lavi moun ki nan bezwen.",
+        "last_updated": "2026-11-09"
     },
     {
         "id": 158,
@@ -1061,31 +1190,38 @@
         ],
         "phone": "781-397-0404",
         "website": "https://www.breadoflifemalden.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Food",
         "desc_en": "Malden Food Mart (Pantry); Everett Mobile Market; Family Care Pantry; Grocery Delivery Program; Evening Meals; Backpack Nutrition Program; Food Access",
         "desc_es": "Malden Food Mart (despensa); Mercado Móvil de Everett; Despensa de Cuidado Familiar; Programa de entrega de comestibles; Cenas; Programa de Nutrición de Mochilas; Acceso a los alimentos",
         "desc_pt": "Malden Food Mart (Despensa); Mercado Móvel Everett; Despensa de Cuidados Familiares; Programa de entrega de alimentos; Jantares; Programa de Nutrição de Mochila; Acesso aos Alimentos",
         "desc_zh": "马尔登食品市场（食品储藏室）；埃弗里特移动市场；家庭护理储藏室；杂货配送计划；晚餐；背包营养计划；食物获取",
         "desc_ht": "Malden Food Mart (Garanjman); Everett Mobile Market; Family Care Pantry; Pwogram livrezon makèt; repa aswè; Pwogram Nitrisyon sakado; Aksè Manje",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 159,
         "name": "Community Cooks",
-        "poc": "Ellenor Barish",
+        "poc": {
+            "name": "Ellenor Barish",
+            "title": "Program Manager"
+        },
         "email": [
             "ellenor@ccooks.org",
             "info@ccooks.org"
         ],
         "phone": "617-501-1073",
         "website": "https://communitycooks.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Food",
-        "desc_en": "For more than three decades, Community Cooks has invested in building trusting partnerships that connect caring volunteers, the human services sector, businesses, civic groups, schools, and faith-based institutions to form a dynamic, growing community with a common goal: to feed our neighbors in need and increase their ability to thrive.",
-        "desc_es": "Durante más de tres décadas, Community Cooks ha invertido en crear asociaciones de confianza que conectan a voluntarios solidarios, el sector de servicios humanos, empresas, grupos cívicos, escuelas e instituciones religiosas para formar una comunidad dinámica y en crecimiento con un objetivo común: alimentar a nuestros vecinos necesitados y aumentar su capacidad de prosperar.",
-        "desc_pt": "Durante mais de três décadas, a Community Cooks investiu na construção de parcerias de confiança que ligam voluntários atenciosos, o sector de serviços humanos, empresas, grupos cívicos, escolas e instituições religiosas para formar uma comunidade dinâmica e crescente com um objectivo comum: alimentar os nossos vizinhos necessitados e aumentar a sua capacidade de prosperar.",
-        "desc_zh": "三十多年来，社区厨师一直致力于建立信任的合作伙伴关系，将爱心志愿者、公共服务部门、企业、公民团体、学校和宗教机构联系起来，形成一个充满活力、不断发展的社区，其共同目标是：为有需要的邻居提供食物，提高他们的发展能力。",
-        "desc_ht": "Pandan plis pase twa deseni, Community Cooks te envesti nan bati patenarya konfyans ki konekte volontè k ap pran swen yo, sektè sèvis imen an, biznis, gwoup sivik, lekòl, ak enstitisyon ki baze sou lafwa pou fòme yon kominote dinamik k ap grandi ak yon objektif komen: nouri vwazen nou yo ki nan bezwen epi ogmante kapasite yo pou yo pwospere.",
-        "last_updated": "2026-11-14"
+        "desc_en": "For more than three decades, Community Cooks has partnered with local human service agencies to provide home-cooked meals for the people they serve, organizing teams of individuals, businesses, and civic, educational, and faith-based groups to volunteer their time and cooking skills to serve their neighbors.",
+        "desc_es": "Durante más de tres décadas, Community Cooks se ha asociado con agencias locales de servicios humanos para proporcionar comidas caseras a las personas a las que sirven, organizando equipos de individuos, empresas y grupos cívicos, educativos y religiosos para ofrecer voluntariamente su tiempo y habilidades culinarias para servir a sus vecinos.",
+        "desc_pt": "Durante mais de três décadas, a Community Cooks fez parceria com agências locais de serviços humanos para fornecer refeições caseiras às pessoas que serve, organizando equipas de indivíduos, empresas e grupos cívicos, educacionais e religiosos para doarem o seu tempo e competências culinárias para servirem os seus vizinhos.",
+        "desc_zh": "三十多年来，社区厨师一直与当地的人类服务机构合作，为他们所服务的人们提供家常饭菜，组织个人、企业、公民、教育和信仰团体组成的团队，自愿贡献自己的时间和烹饪技能来为邻居服务。",
+        "desc_ht": "Pandan plis pase twa deseni, Community Cooks te fè patenarya ak ajans sèvis imen lokal yo pou bay moun y ap sèvi manje manje lakay yo, òganize ekip moun, biznis, ak gwoup sivik, edikasyon, ak gwoup ki baze sou lafwa pou yo ofri tan yo ak ladrès pou kwit manje kòm volontè pou sèvi vwazen yo.",
+        "last_updated": "2026-11-19"
     },
     {
         "id": 160,
@@ -1094,13 +1230,15 @@
         "email": "MAVolunteers@redcross.org",
         "phone": "781-410-3670",
         "website": "https://www.redcross.org/local/massachusetts.html",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "The American Red Cross Massachusetts Region is part of the largest and most diverse service organization in the United States, serving the 7.029 million residents of the 351 cities and towns of Massachusetts.  The Red Cross provides food and shelter in emergencies, operates the largest food pantry in New England, teaches lifesaving skills, trains nurses’ aides and certified nursing assistants, serves members of the Armed Forces, and more. All assistance from the Red Cross is free, made possible by voluntary donations of time and money from the American people.",
         "desc_es": "La Región de Massachusetts de la Cruz Roja Estadounidense es parte de la organización de servicios más grande y diversa de los Estados Unidos y presta servicios a los 7,029 millones de residentes de las 351 ciudades y pueblos de Massachusetts.  La Cruz Roja brinda alimentos y refugio en emergencias, opera la despensa de alimentos más grande de Nueva Inglaterra, enseña habilidades para salvar vidas, capacita a asistentes de enfermería y asistentes de enfermería certificados, presta servicios a miembros de las Fuerzas Armadas y más. Toda la asistencia de la Cruz Roja es gratuita y es posible gracias a donaciones voluntarias de tiempo y dinero del pueblo estadounidense.",
         "desc_pt": "A Região de Massachusetts da Cruz Vermelha Americana faz parte da maior e mais diversificada organização de serviços dos Estados Unidos, atendendo 7,029 milhões de residentes das 351 cidades e vilas de Massachusetts.  A Cruz Vermelha fornece alimentos e abrigo em emergências, opera a maior despensa de alimentos da Nova Inglaterra, ensina habilidades para salvar vidas, treina auxiliares de enfermagem e auxiliares de enfermagem certificados, atende membros das Forças Armadas e muito mais. Toda a assistência da Cruz Vermelha é gratuita, possibilitada por doações voluntárias de tempo e dinheiro do povo americano.",
         "desc_zh": "美国红十字会马萨诸塞地区是美国最大、最多元化的服务组织的一部分，为马萨诸塞州 351 个城镇的 702.9 万居民提供服务。  红十字会在紧急情况下提供食物和住所，经营新英格兰最大的食品储藏室，教授救生技能，培训护士助手和经过认证的护理助理，为武装部队成员提供服务等等。红十字会提供的所有援助都是免费的，都是通过美国人民自愿捐赠的时间和金钱来实现的。",
         "desc_ht": "Lakwa Wouj Ameriken Rejyon Massachusetts se yon pati nan pi gwo ak divès òganizasyon sèvis Ozetazini, k ap sèvi 7.029 milyon moun ki abite nan 351 vil ak vil Massachusetts yo.  Lakwa Wouj bay manje ak abri nan ijans, opere pi gwo gadmanje manje nan New England, anseye ladrès pou sove lavi, fòme èd enfimyè yo ak asistan enfimyè ki sètifye, sèvi manm Fòs Lame yo, ak plis ankò. Tout asistans Lakwa Wouj la gratis, sa posib grasa donasyon volontè tan ak lajan pèp Ameriken an.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 161,
@@ -1127,13 +1265,15 @@
         ],
         "phone": null,
         "website": "https://biketothesea.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "We provide a community space called the Bike Kitchen which holds weekly “shop hours” to provide people with bike stands, tools, and cheap or free spare parts to fix their bikes. One or more volunteers staff the shop hours to keep track of tools and equipment and offer pointers. We encourage micro-mobility by providing refurbished adult and children’s bicycles upon availability. We provide social events and group bike rides in and near the communities which travel along the Northern Strand Trail. We also help to advocate improved cycling and pedestrian infrastructure in Malden.",
         "desc_es": "Ofrecemos un espacio comunitario llamado Bike Kitchen que tiene “horarios de tienda” semanales para brindar a las personas soportes para bicicletas, herramientas y repuestos baratos o gratuitos para reparar sus bicicletas. Uno o más voluntarios trabajan en el horario del taller para realizar un seguimiento de las herramientas y equipos y ofrecer sugerencias. Fomentamos la micromovilidad proporcionando bicicletas para adultos y niños reacondicionadas según disponibilidad. Ofrecemos eventos sociales y paseos en bicicleta en grupo dentro y cerca de las comunidades que recorren Northern Strand Trail. También ayudamos a promover una mejor infraestructura para ciclistas y peatones en Malden.",
         "desc_pt": "Oferecemos um espaço comunitário chamado Bike Kitchen, que realiza “horários de loja” semanais para fornecer às pessoas suportes para bicicletas, ferramentas e peças de reposição baratas ou gratuitas para consertar suas bicicletas. Um ou mais voluntários trabalham no horário da loja para controlar as ferramentas e equipamentos e oferecer dicas. Incentivamos a micromobilidade, fornecendo bicicletas remodeladas para adultos e crianças, mediante disponibilidade. Oferecemos eventos sociais e passeios de bicicleta em grupo dentro e perto das comunidades que percorrem a Northern Strand Trail. Também ajudamos a defender a melhoria da infraestrutura para ciclistas e pedestres em Malden.",
         "desc_zh": "我们提供一个名为“自行车厨房”的社区空间，每周都有“商店时间”，为人们提供自行车架、工具以及廉价或免费的备件来修理自行车。一名或多名志愿者在商店工作时间负责跟踪工具和设备并提供指导。我们根据情况提供翻新的成人和儿童自行车，鼓励微型出行。我们在沿着北海岸步道行驶的社区内和附近提供社交活动和团体自行车骑行活动。我们还帮助倡导改善马尔登的自行车和行人基础设施。",
         "desc_ht": "Nou bay yon espas kominotè ki rele Bike Kitchen ki kenbe \"orè magazen\" chak semèn pou bay moun sipò pou bisiklèt, zouti, ak pyès rezèv bon mache oswa gratis pou ranje bisiklèt yo. Youn oswa plizyè volontè anplwaye èdtan magazen yo pou kenbe tras zouti ak ekipman epi ofri konsèy. Nou ankouraje mikwo-mobilite lè nou bay bisiklèt pou granmoun ak timoun renovasyon selon disponiblite. Nou bay evènman sosyal ak gwoup monte bisiklèt nan ak toupre kominote yo ki vwayaje sou Northern Strand Trail la. Nou ede tou defann amelyore enfrastrikti monte bisiklèt ak pyeton nan Malden.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 162,
@@ -1142,13 +1282,15 @@
         "email": "tina.hardy@tuftsmedicine.org",
         "phone": "339-224-2515",
         "website": "https://www.tuftsmedicine.org/get-care/our-locations/about-care-home",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "Home Health, Palliative and Hospice.  Health Care with respect and dignity in the comfort of their home",
         "desc_es": "Salud Domiciliaria, Paliativos y Hospicios.  Atención de la Salud con respeto y dignidad en la comodidad de su hogar.",
         "desc_pt": "Saúde Domiciliar, Paliativos e Hospice.  Cuidar da Saúde com respeito e dignidade no conforto do seu lar",
         "desc_zh": "家庭健康、姑息治疗和临终关怀。  在舒适的家中享受尊重和尊严的医疗保健",
         "desc_ht": "Sante Kay, Palyatif ak Hospice.  Swen Sante ak respè ak diyite nan konfò lakay yo",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 163,
@@ -1157,13 +1299,15 @@
         "email": "ich@icommunityhealth.org",
         "phone": "781-338-0300",
         "website": "https://icommunityhealth.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "ICH is a nonprofit consulting organization that provides participatory evaluation, applied research, assessment, planning, and data services. We help healthcare institutions, government agencies, and community-based organizations improve their services and maximize program impact.  ICH also runs the Leah Zallman Center for Immigrant Health Research, which partners with immigrant communities, advocates, policymakers, and social and health systems on actionable research to improve immigrant health and wellbeing.",
-        "desc_es": "ICH es una organización de consultoría sin fines de lucro que brinda servicios de evaluación participativa, investigación aplicada, evaluación, planificación y datos. Ayudamos a las instituciones de atención médica, agencias gubernamentales y organizaciones comunitarias a mejorar sus servicios y maximizar el impacto del programa.  ICH también dirige el Centro Leah Zallman para la Investigación de la Salud de los Inmigrantes, que colabora con comunidades de inmigrantes, defensores, formuladores de políticas y sistemas sociales y de salud en investigaciones prácticas para mejorar la salud y el bienestar de los inmigrantes.",
+        "desc_es": "ICH es una organización de consultoría sin fines de lucro que brinda servicios de evaluación participativa, investigación aplicada, valoración, planificación y datos. Ayudamos a las instituciones de atención médica, agencias gubernamentales y organizaciones comunitarias a mejorar sus servicios y maximizar el impacto del programa.  ICH también dirige el Centro Leah Zallman para la Investigación de la Salud de los Inmigrantes, que colabora con comunidades de inmigrantes, defensores, formuladores de políticas y sistemas sociales y de salud en investigaciones prácticas para mejorar la salud y el bienestar de los inmigrantes.",
         "desc_pt": "A ICH é uma organização de consultoria sem fins lucrativos que fornece avaliação participativa, pesquisa aplicada, avaliação, planejamento e serviços de dados. Ajudamos instituições de saúde, agências governamentais e organizações comunitárias a melhorar seus serviços e maximizar o impacto do programa.  O ICH também administra o Centro Leah Zallman para Pesquisa em Saúde de Imigrantes, que faz parceria com comunidades de imigrantes, defensores, legisladores e sistemas sociais e de saúde em pesquisas acionáveis ​​para melhorar a saúde e o bem-estar dos imigrantes.",
         "desc_zh": "ICH 是一家非营利性咨询组织，提供参与式评估、应用研究、评估、规划和数据服务。我们帮助医疗机构、政府机构和社区组织改善服务并最大限度地提高计划影响。  ICH 还运营着 Leah Zallman 移民健康研究中心，该中心与移民社区、倡导者、政策制定者以及社会和卫生系统合作开展可行的研究，以改善移民的健康和福祉。",
         "desc_ht": "ICH se yon òganizasyon konsiltan san bi likratif ki bay evalyasyon patisipatif, rechèch aplike, evalyasyon, planifikasyon, ak sèvis done. Nou ede enstitisyon swen sante yo, ajans gouvènman yo ak òganizasyon kominotè yo amelyore sèvis yo epi maksimize enpak pwogram yo.  ICH dirije tou Leah Zallman Center for Immigrant Health Research, ki fè patenarya ak kominote imigran yo, defansè yo, moun k ap fè politik yo, ak sistèm sosyal ak sante yo sou rechèch ki ka pran aksyon pou amelyore sante ak byennèt imigran yo.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 164,
@@ -1178,13 +1322,15 @@
         ],
         "phone": "617-440-1733",
         "website": "https://www.ippnw.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "IPPNW is a non-partisan federation of national medical groups in 56 countries, representing tens of thousands of doctors, medical students, other health workers, and concerned citizens who share the common goal of creating a more peaceful and secure world freed from the threat of nuclear annihilation and armed violence.",
         "desc_es": "IPPNW es una federación no partidista de grupos médicos nacionales en 56 países, que representa a decenas de miles de médicos, estudiantes de medicina, otros trabajadores de la salud y ciudadanos preocupados que comparten el objetivo común de crear un mundo más pacífico y seguro, libre de la amenaza de la aniquilación nuclear y la violencia armada.",
         "desc_pt": "A IPPNW é uma federação apartidária de grupos médicos nacionais em 56 países, que representa dezenas de milhares de médicos, estudantes de medicina, outros profissionais de saúde e cidadãos preocupados que partilham o objectivo comum de criar um mundo mais pacífico e seguro, livre da ameaça de aniquilação nuclear e da violência armada.",
         "desc_zh": "IPPNW 是一个由 56 个国家的国家医疗团体组成的无党派联合会，代表数以万计的医生、医学生、其他卫生工作者和关心此事的公民，他们的共同目标是创建一个更加和平、安全的世界，免受核毁灭和武装暴力的威胁。",
         "desc_ht": "IPPNW se yon federasyon ki pa patizan gwoup medikal nasyonal nan 56 peyi, ki reprezante dè dizèn de milye doktè, etidyan medikal, lòt travayè sante, ak sitwayen konsène ki pataje objektif komen pou kreye yon mond ki pi lapè ak plis sekirite libere anba menas aniilasyon nikleyè ak vyolans ame.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 165,
@@ -1193,13 +1339,15 @@
         "email": "maldenovercomingaddiction@gmail.com",
         "phone": "781-838-2203",
         "website": "https://www.maldenovercomingaddiction.com/",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "Our Mission is to connect the community with addiction support and recovery services, remove the stigma of addiction, and fight to eliminate overdose fatalities in Malden and surrounding communities.",
         "desc_es": "Nuestra misión es conectar a la comunidad con servicios de recuperación y apoyo a las adicciones, eliminar el estigma de la adicción y luchar para eliminar las muertes por sobredosis en Malden y las comunidades circundantes.",
         "desc_pt": "Nossa missão é conectar a comunidade com serviços de apoio e recuperação de dependências, remover o estigma da dependência e lutar para eliminar as mortes por overdose em Malden e nas comunidades vizinhas.",
         "desc_zh": "我们的使命是将社区与成瘾支持和康复服务联系起来，消除成瘾的耻辱，并努力消除马尔登及周边社区的服药过量死亡事件。",
         "desc_ht": "Misyon nou se konekte kominote a ak sipò pou adiksyon ak sèvis rekiperasyon, retire stigma nan dejwe, epi goumen pou elimine moun ki mouri nan surdozaj nan Malden ak kominote ki antoure.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-09"
     },
     {
         "id": 166,
@@ -1216,13 +1364,15 @@
         ],
         "phone": "781-321-0073",
         "website": "https://www.mv-ymca.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "The Mystic Valley YMCA (serving Everett, Malden, Medford and neighboring cities) serves diverse individuals of all ages with a focus on youth development, healthy living, and social responsibility. Our mission is to strengthen our communities with relevant, continually evolving programs and services that enrich the lives of all people in spirit, mind, and body. Our Y has a 143-year history as a welcoming organization that adapts to meet the changing needs of youth, families, and seniors in the communities we serve.",
         "desc_es": "Mystic Valley YMCA (que presta servicios en Everett, Malden, Medford y ciudades vecinas) atiende a personas diversas de todas las edades con un enfoque en el desarrollo juvenil, la vida saludable y la responsabilidad social. Nuestra misión es fortalecer nuestras comunidades con programas y servicios relevantes y en continua evolución que enriquezcan las vidas de todas las personas en espíritu, mente y cuerpo. Nuestra Y tiene una historia de 143 años como una organización acogedora que se adapta para satisfacer las necesidades cambiantes de los jóvenes, las familias y las personas mayores en las comunidades a las que servimos.",
         "desc_pt": "O Mystic Valley YMCA (atendendo Everett, Malden, Medford e cidades vizinhas) atende diversos indivíduos de todas as idades com foco no desenvolvimento dos jovens, vida saudável e responsabilidade social. Nossa missão é fortalecer nossas comunidades com programas e serviços relevantes e em constante evolução que enriquecem a vida de todas as pessoas em espírito, mente e corpo. Nosso Y tem uma história de 143 anos como uma organização acolhedora que se adapta para atender às novas necessidades de jovens, famílias e idosos nas comunidades que atendemos.",
         "desc_zh": "神秘谷基督教青年会（为埃弗雷特、马尔登、梅德福和邻近城市提供服务）为各个年龄段的不同个人提供服务，重点关注青少年发展、健康生活和社会责任。我们的使命是通过相关的、不断发展的项目和服务来加强我们的社区，丰富所有人的精神、思想和身体生活。我们的 Y 作为一个热情好客的组织拥有 143 年的历史，致力于满足我们所服务社区中年轻人、家庭和老年人不断变化的需求。",
         "desc_ht": "Mystic Valley YMCA (ki sèvi Everett, Malden, Medford ak vil vwazen yo) sèvi divès moun ki gen tout laj ak yon konsantre sou devlopman jèn, lavi an sante, ak responsablite sosyal. Misyon nou se ranfòse kominote nou yo ak pwogram ak sèvis ki enpòtan, ki kontinye ap evolye ki anrichi lavi tout moun nan lespri, lespri ak kò. Y nou an gen yon istwa 143 ane kòm yon òganizasyon akeyan ki adapte pou satisfè bezwen k ap chanje jèn, fanmi, ak granmoun aje nan kominote nou sèvi yo.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-12"
     },
     {
         "id": 167,
@@ -1231,13 +1381,15 @@
         "email": "run@rcmalden.com",
         "phone": null,
         "website": "https://rcmalden.com/",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "Run Club of Malden’s mission is to combine camaraderie, running, and community service in a fun and welcoming environment.",
         "desc_es": "La misión de Run Club of Malden es combinar camaradería, correr y servicio comunitario en un ambiente divertido y acogedor.",
         "desc_pt": "A missão do Run Club of Malden é combinar camaradagem, corrida e serviço comunitário em um ambiente divertido e acolhedor.",
         "desc_zh": "马尔登跑步俱乐部的使命是将友情、跑步和社区服务结合在一个有趣和热情的环境中。",
         "desc_ht": "Misyon Run Club of Malden se konbine kamaradri, kouri, ak sèvis kominotè nan yon anviwònman amizan ak akeyan.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 168,
@@ -1253,13 +1405,15 @@
         ],
         "phone": "781-480-4937",
         "website": "https://www.bridgerecoverycenter.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "The Bridge Recovery Center is a peer driven all-inclusive environment motivated to assist all pathways to recovery. We encourage individuals to evolve through the process of change, learning how to heal, provide hope and assist in connection. We support people in sustaining their recovery so they can thrive in their community.",
         "desc_es": "El Bridge Recovery Center es un entorno integral impulsado por pares y motivado para ayudar en todos los caminos hacia la recuperación. Alentamos a las personas a evolucionar a través del proceso de cambio, aprendiendo cómo sanar, brindar esperanza y ayudar en conexión. Apoyamos a las personas para que mantengan su recuperación para que puedan prosperar en su comunidad.",
         "desc_pt": "O Bridge Recovery Center é um ambiente inclusivo orientado por pares e motivado para auxiliar todos os caminhos de recuperação. Encorajamos os indivíduos a evoluir através do processo de mudança, aprendendo como curar, fornecer esperança e ajudar na conexão. Apoiamos as pessoas na sustentação da sua recuperação para que possam prosperar na sua comunidade.",
         "desc_zh": "Bridge 康复中心是一个同行驱动的包容性环境，致力于协助所有康复途径。我们鼓励个人在改变的过程中不断发展，学习如何治愈、提供希望并协助建立联系。我们支持人们维持康复，以便他们能够在社区中茁壮成长。",
         "desc_ht": "Bridge Recovery Center se yon anviwonman tout-enklizif ki baze sou kanmarad ki motive pou ede tout chemen rekiperasyon an. Nou ankouraje moun yo evolye atravè pwosesis chanjman an, aprann kijan pou geri, bay espwa ak ede nan koneksyon. Nou sipòte moun nan soutni rekiperasyon yo pou yo ka pwospere nan kominote yo.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 169,
@@ -1279,13 +1433,15 @@
             "781-922-0281"
         ],
         "website": "https://www.cityofmalden.org/1127/Malden-Cares",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "Providing assistance with recovery support, intervention, and the facilitating of important resources such as therapy, psychiatry, MAT, rehab, and detox.",
         "desc_es": "Brindar asistencia con apoyo de recuperación, intervención y facilitar recursos importantes como terapia, psiquiatría, MAT, rehabilitación y desintoxicación.",
         "desc_pt": "Fornecer assistência com apoio à recuperação, intervenção e facilitação de recursos importantes, como terapia, psiquiatria, MAT, reabilitação e desintoxicação.",
         "desc_zh": "提供康复支持、干预以及促进治疗、精神病学、MAT、康复和戒毒等重要资源的帮助。",
         "desc_ht": "Bay asistans ak sipò rekiperasyon, entèvansyon, ak fasilite resous enpòtan tankou terapi, sikyatri, MAT, reyabilitasyon, ak dezentoksikasyon.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 170,
@@ -1294,13 +1450,15 @@
         "email": "Through their website",
         "phone": null,
         "website": "https://www.thegreatmaldenoutdoors.com/?scLang=en",
+        "location": null,
+        "meeting_time": null,
         "category": "Healthcare",
         "desc_en": "The goal of The Great Malden Outdoors is to make outdoor recreation equitable for all. The city of Malden, MA has the unique combination of being the 4th most diverse city in the state of Massachusetts and home to a wide array of some of the most accessible outdoor recreation spaces in the country.  We are a resource to get more people outside, protect these special outdoor spaces, help people join the Outdoor Industry or Green Economy, and ultimately create more stewards for The Great Outdoors both within and beyond Malden.",
         "desc_es": "El objetivo de The Great Malden Outdoors es hacer que la recreación al aire libre sea equitativa para todos. La ciudad de Malden, MA, tiene la combinación única de ser la cuarta ciudad más diversa del estado de Massachusetts y alberga una amplia gama de algunos de los espacios recreativos al aire libre más accesibles del país.  Somos un recurso para sacar a más personas, proteger estos espacios especiales al aire libre, ayudar a las personas a unirse a la industria al aire libre o la economía verde y, en última instancia, crear más administradores para The Great Outdoors tanto dentro como fuera de Malden.",
         "desc_pt": "O objetivo do The Great Malden Outdoors é tornar a recreação ao ar livre equitativa para todos. A cidade de Malden, MA tem a combinação única de ser a quarta cidade mais diversificada do estado de Massachusetts e abrigar uma grande variedade de alguns dos espaços recreativos ao ar livre mais acessíveis do país.  Somos um recurso para levar mais pessoas para fora, proteger esses espaços especiais ao ar livre, ajudar as pessoas a ingressar na indústria de atividades ao ar livre ou na economia verde e, em última análise, criar mais administradores para as grandes atividades ao ar livre, dentro e fora de Malden.",
         "desc_zh": "大马尔登户外活动的目标是让所有人都能享受到公平的户外休闲活动。马萨诸塞州马尔登市拥有独特的结合，是马萨诸塞州第四大最多元化的城市，并且拥有该国一些最便利的户外休闲空间。  我们是吸引更多人户外活动、保护这些特殊户外空间、帮助人们加入户外产业或绿色经济，并最终为莫尔登内外的伟大户外活动创造更多管理者的资源。",
         "desc_ht": "Objektif Great Malden Outdoors se fè rekreyasyon deyò ekitab pou tout moun. Vil Malden, MA gen yon konbinezon inik pou li se 4yèm vil ki pi divèsifye nan eta Massachusetts epi ki gen yon pakèt espas lwazi deyò ki pi aksesib nan peyi a.  Nou se yon resous pou fè plis moun deyò, pwoteje espas espesyal deyò sa yo, ede moun rantre nan Endistri Deyò oswa Ekonomi Vèt la, epi finalman kreye plis jeran pou The Great Outdoors tou de andedan ak pi lwen pase Malden.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 171,
@@ -1309,16 +1467,18 @@
         "email": "vanessa.morales@bostonabcd.org",
         "phone": "781-321-2501",
         "website": "https://bostonabcd.org/location/mystic-valley-opportunity-center/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Healthcare",
             "Community"
         ],
         "desc_en": "We are a nonprofit human services organization that each year impacts 100,000 residents with the tools and resources needed to transition from poverty to stability and from stability to success.  To fulfill this purpose, we use a comprehensive approach that systematically addresses the range of barriers faced by households in poverty, from day-to-day crises to longterm needs for jobs and education.",
-        "desc_es": "Somos una organización de servicios humanos sin fines de lucro que cada año impacta a 100,000 residentes con las herramientas y recursos necesarios para la transición de la pobreza a la estabilidad y de la estabilidad al éxito.  Para cumplir este propósito, utilizamos un enfoque integral que aborda sistemáticamente la variedad de barreras que enfrentan los hogares en situación de pobreza, desde las crisis cotidianas hasta las necesidades a largo plazo de empleo y educación.",
+        "desc_es": "Somos una organización de servicios humanos sin fines de lucro que cada año impacta a 100,000 residentes con las herramientas y recursos necesarios para la transición de la pobreza a la estabilidad y de la estabilidad al éxito.  Para cumplir con este propósito, utilizamos un enfoque integral que aborda sistemáticamente la variedad de barreras que enfrentan los hogares en situación de pobreza, desde las crisis cotidianas hasta las necesidades a largo plazo de empleo y educación.",
         "desc_pt": "Somos uma organização de serviços humanos sem fins lucrativos que todos os anos impacta 100.000 residentes com as ferramentas e recursos necessários para a transição da pobreza para a estabilidade e da estabilidade para o sucesso.  Para cumprir este objectivo, utilizamos uma abordagem abrangente que aborda sistematicamente a série de barreiras enfrentadas pelas famílias em situação de pobreza, desde as crises quotidianas até às necessidades a longo prazo de emprego e educação.",
         "desc_zh": "我们是一家非营利性人类服务组织，每年为 100,000 名居民提供从贫困到稳定、从稳定到成功过渡所需的工具和资源。  为了实现这一目标，我们采用综合方法，系统地解决贫困家庭面临的一系列障碍，从日常危机到就业和教育的长期需求。",
         "desc_ht": "Nou se yon òganizasyon sèvis imen san bi likratif ki chak ane afekte 100,000 rezidan ak zouti ak resous ki nesesè pou tranzisyon soti nan povrete a estabilite ak soti nan estabilite nan siksè.  Pou akonpli objektif sa a, nou itilize yon apwòch konplè ki abòde sistematikman seri baryè fanmi ki nan povrete yo rankontre, soti nan kriz chak jou rive nan bezwen alontèm pou travay ak edikasyon.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-09"
     },
     {
         "id": 172,
@@ -1327,6 +1487,8 @@
         "email": "blueprintsoflove@gmail.com",
         "phone": "978-935-6335",
         "website": "https://www.blueprintsoflove.com/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Healthcare",
             "Family"
@@ -1336,7 +1498,7 @@
         "desc_pt": "Blueprints of Love é uma organização sem fins lucrativos que projeta salas de cura e criatividade para crianças que atualmente lutam contra doenças graves.\r\n \r\nSomos uma organização 100% voluntária, fundada e administrada em Boston. Cada um dos nossos projetos tem o único propósito de revitalizar o espírito e a imaginação de uma criança, ao mesmo tempo que fornece todos os elementos essenciais para um espaço de cura próprio. Blueprints of Love trabalha em estreita colaboração com cada família para criar juntos o quarto dos sonhos de cada criança.",
         "desc_zh": "Blueprints of Love 是一个非营利组织，为目前与严重疾病作斗争的儿童设计治疗和创造力的房间。\r\n \r\n我们是一个 100% 以志愿者为基础、在波士顿创立和运营的组织。我们每个项目的唯一目的是重振孩子的精神和想象力，同时为他们自己的治疗空间提供所有必需品。爱的蓝图与每个家庭紧密合作，共同打造每个孩子的终极梦想房间。",
         "desc_ht": "Blueprints of Love se yon òganizasyon san bi likratif, k ap desine chanm gerizon ak kreyativite pou timoun k ap goumen ak maladi grav kounye a.\r\n \r\nNou se yon òganizasyon 100% volontè ki baze nan Boston, ki te fonde epi ki dirije. Chak nan pwojè nou yo gen sèl objektif pou revitalize lespri ak imajinasyon yon timoun pandan y ap bay tout bagay esansyèl pou yon espas gerizon pwòp yo. Blueprints of Love travay kole kole ak chak fanmi pou kreye dènye chanm rèv chak timoun ansanm.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 173,
@@ -1351,13 +1513,15 @@
         ],
         "phone": "617-448-8120",
         "website": "https://bostonabcd.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Homelessness",
         "desc_en": "ABCD Housing and Homelessness Prevention services in Mystic Valley include a range of Housing Counseling and Rental Assistance programs that can provide immediate relief, as well as referrals and resources if you’re homeless or are at risk of homelessness.",
         "desc_es": "Los servicios ABCD de Prevención de Vivienda y Personas sin Hogar en Mystic Valley incluyen una variedad de programas de asesoramiento sobre vivienda y asistencia para el alquiler que pueden brindar alivio inmediato, así como referencias y recursos si no tiene hogar o corre riesgo de quedarse sin hogar.",
         "desc_pt": "Os serviços ABCD de Prevenção de Habitação e Sem-Abrigo em Mystic Valley incluem uma gama de programas de Aconselhamento Habitacional e Assistência ao Aluguel que podem fornecer alívio imediato, bem como referências e recursos se você estiver sem-teto ou em risco de ficar sem-teto.",
         "desc_zh": "神秘谷的 ABCD 住房和无家可归预防服务包括一系列住房咨询和租赁援助计划，这些计划可以提供立即救济，以及在您无家可归或面临无家可归风险时提供转介和资源。",
-        "desc_ht": "Sèvis ABCD pou Lojman ak Sanzabri nan Mystic Valley gen ladan yon seri pwogram Asistans pou Lojman ak Asistans pou Lojman ki ka bay soulajman imedya, ansanm ak referans ak resous si w pa gen kay oswa si w gen risk pou w pa gen kay.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Sèvis ABCD pou Prevansyon Lojman ak Sanzabri nan Mystic Valley gen ladan yon seri pwogram Konsèy pou Lojman ak Asistans pou Lwaye ki ka bay soulajman imedya, ansanm ak referans ak resous si w pa gen kay oswa si w gen risk pou w pa gen kay.",
+        "last_updated": "2026-11-09"
     },
     {
         "id": 174,
@@ -1366,6 +1530,8 @@
         "email": "andres@clvu.org",
         "phone": "617-524-3541",
         "website": "https://www.clvu.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Homelessness",
             "Housing"
@@ -1374,8 +1540,8 @@
         "desc_es": "City Life/Vida Urbana es una organización comunitaria de base comprometida con la lucha por la justicia racial, social y económica y la igualdad de género mediante la construcción del poder de la clase trabajadora. Promovemos el empoderamiento individual, desarrollamos líderes comunitarios y construimos poder colectivo para lograr un cambio sistémico y transformar la sociedad.",
         "desc_pt": "City Life/Vida Urbana é uma organização comunitária de base comprometida com a luta pela justiça racial, social e econômica e pela igualdade de gênero por meio da construção do poder da classe trabalhadora. Promovemos o empoderamento individual, desenvolvemos líderes comunitários e construímos poder coletivo para efetuar mudanças sistêmicas e transformar a sociedade.",
         "desc_zh": "City Life/Vida Urbana 是一个草根社区组织，致力于通过建立工人阶级权力来争取种族、社会和经济正义以及性别平等。我们促进个人赋权，培养社区领袖并建立集体力量，以实现系统性变革和社会转型。",
-        "desc_ht": "City Life/Vida Urbana se yon òganizasyon kominotè de baz ki angaje nan batay pou jistis rasyal, sosyal ak ekonomik ak egalite sèks nan bati pouvwa klas travayè yo. Nou ankouraje otonòm endividyèl, devlope lidè kominotè yo ak bati pouvwa kolektif pou efè chanjman sistemik epi transfòme sosyete a.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "City Life/Vida Urbana se yon òganizasyon kominotè de baz ki angaje nan batay pou jistis rasyal, sosyal ak ekonomik ak egalite sèks nan bati pouvwa klas travayè yo. Nou ankouraje otonòm endividyèl, devlope lidè kominotè yo epi konstwi pouvwa kolektif pou efè chanjman sistemik epi transfòme sosyete a.",
+        "last_updated": "2026-11-10"
     },
     {
         "id": 175,
@@ -1387,6 +1553,8 @@
         ],
         "phone": "781-322-9119",
         "website": "https://housingfamilies.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Homelessness",
             "Housing"
@@ -1394,9 +1562,9 @@
         "desc_en": "At Housing Families, we are working to achieve housing equity and wellbeing for all. We partner with communities, families, and individuals to ensure housing stability by offering tailored services including temporary and permanent housing, food assistance, counseling and therapy, legal services, and youth programs.",
         "desc_es": "En Housing Families trabajamos para lograr la equidad en la vivienda y el bienestar para todos. Nos asociamos con comunidades, familias e individuos para garantizar la estabilidad de la vivienda ofreciendo servicios personalizados que incluyen vivienda temporal y permanente, asistencia alimentaria, asesoramiento y terapia, servicios legales y programas para jóvenes.",
         "desc_pt": "Na Housing Families, trabalhamos para alcançar igualdade habitacional e bem-estar para todos. Estabelecemos parcerias com comunidades, famílias e indivíduos para garantir a estabilidade habitacional, oferecendo serviços personalizados, incluindo habitação temporária e permanente, assistência alimentar, aconselhamento e terapia, serviços jurídicos e programas para jovens.",
-        "desc_zh": "在住房家庭，我们致力于实现住房公平和所有人的福祉。我们与社区、家庭和个人合作，通过提供量身定制的服务（包括临时和永久住房、粮食援助、咨询和治疗、法律服务和青年计划）来确保住房稳定。",
+        "desc_zh": "在住房家庭，我们致力于实现住房公平和所有人的福祉。我们与社区、家庭和个人合作，通过提供定制服务（包括临时和永久住房、粮食援助、咨询和治疗、法律服务和青年计划）来确保住房稳定。",
         "desc_ht": "Nan Housing Families, n ap travay pou reyalize ekite lojman ak byennèt pou tout moun. Nou patenarya ak kominote yo, fanmi yo, ak moun yo pou asire estabilite lojman lè nou ofri sèvis ki tayè tankou lojman tanporè ak pèmanan, asistans manje, konsèy ak terapi, sèvis legal, ak pwogram jèn.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-09"
     },
     {
         "id": 176,
@@ -1405,6 +1573,8 @@
         "email": "info@maldenrenters.org",
         "phone": null,
         "website": "https://www.facebook.com/maldenrenters",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Homelessness",
             "Housing"
@@ -1413,8 +1583,8 @@
         "desc_es": "La Malden Renters Coalition es una coalición diversa y multigeneracional de inquilinos y defensores de la justicia en materia de vivienda que tiene como objetivo activar, empoderar y amplificar las voces de otros inquilinos para luchar por la justicia en materia de vivienda en Malden. Si bien más de la mitad de los habitantes de Maldon alquilan, las necesidades de los inquilinos en toda nuestra ciudad siguen siendo una idea de último momento para muchos funcionarios electos locales. Creemos que es hora de que eso cambie.",
         "desc_pt": "A Malden Renters Coalition é uma coalizão diversificada e multigeracional de locatários e defensores da justiça habitacional que visa ativar, capacitar e amplificar as vozes de outros locatários para lutar pela justiça habitacional em Malden. Embora mais de metade dos maldonianos aluguem, as necessidades dos inquilinos em toda a nossa cidade continuam a ser uma reflexão tardia para muitas autoridades eleitas locais. Acreditamos que é hora de isso mudar.",
         "desc_zh": "马尔登租房者联盟是一个由租房者和住房正义倡导者组成的多元化、多代联盟，旨在激活、赋权和放大其他租房者的声音，以争取马尔登的住房正义。虽然超过一半的马尔登人租房，但我们城市各地租房者的需求仍然是许多地方民选官员事后才想到的。我们相信现在是改变这一现状的时候了。",
-        "desc_ht": "Malden Renters Coalition se yon kowalisyon divès, plizyè jenerasyon nan lokatè ak defansè jistis lojman ki vize aktive, bay pouvwa, ak anplifye vwa lòt lokatè yo nan lòd yo goumen pou jistis lojman nan Malden. Pandan ke plis pase mwatye nan Maldonyen yo lwe, bezwen lokatè yo atravè vil nou an rete yon apre panse pou anpil ofisyèl lokal eli. Nou kwè li lè pou sa chanje.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Malden Renters Coalition se yon kowalisyon divès, plizyè jenerasyon nan lokatè ak defansè jistis lojman ki vize aktive, otorize, ak anplifye vwa yo nan lòt lokatè yo nan lòd yo goumen pou jistis lojman nan Malden. Pandan ke plis pase mwatye nan Maldonyen yo lwe, bezwen lokatè yo atravè vil nou an rete yon apre panse pou anpil ofisyèl lokal eli. Nou kwè li lè pou sa chanje.",
+        "last_updated": null
     },
     {
         "id": 177,
@@ -1426,6 +1596,8 @@
         ],
         "phone": "802-526-4783",
         "website": "https://www.maldenwarmingcenter.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Homelessness",
             "Housing"
@@ -1435,7 +1607,7 @@
         "desc_pt": "Oferecemos um local aconchegante, seguro e hospitaleiro para pessoas desabrigadas e desabrigadas dormirem de 1º de dezembro a 31 de março.",
         "desc_zh": "12 月 1 日至 3 月 31 日期间，我们为无家可归和无家可归的人提供温暖、安全和好客的住宿场所。",
         "desc_ht": "Nou bay yon kote ki cho, ki an sekirite ak akeyan pou moun ki pa gen abri epi ki pa gen kay pou yo dòmi soti 1ye desanm rive 31 mas.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 178,
@@ -1444,6 +1616,8 @@
         "email": "help@helprehumanize.org",
         "phone": "339-857-2356",
         "website": "https://www.helprehumanize.org/",
+        "location": null,
+        "meeting_time": null,
         "category": [
             "Homelessness",
             "Housing"
@@ -1452,8 +1626,8 @@
         "desc_es": "El Proyecto de Rehumanización se asocia con personas sin hogar para construir caminos hacia la estabilidad, la dignidad y las oportunidades, combinando un alcance compasivo con atención integral y defensa sistémica.",
         "desc_pt": "O Projeto de Reumanização faz parceria com pessoas que vivem em situação de rua para construir caminhos em direção à estabilidade, dignidade e oportunidades – combinando a divulgação compassiva com cuidados abrangentes e defesa sistêmica.",
         "desc_zh": "重新人性化项目与无家可归的个人合作，建立通往稳定、尊严和机会的道路——将富有同情心的外展活动与全方位护理和系统性宣传相结合。",
-        "desc_ht": "Pwojè Reimanizasyon an fè patenarya ak moun ki fè eksperyans sanzabri pou konstwi chemen ki mennen nan estabilite, diyite, ak opòtinite — konbine sansibilizasyon konpasyon ak swen konplè ak defans sistemik.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Pwojè Reimanizasyon an fè patenarya ak moun ki fè eksperyans sanzabri pou konstwi chemen ki mennen nan direksyon estabilite, diyite, ak opòtinite — konbine sansibilizasyon konpasyon ak swen konplè ak defans sistemik.",
+        "last_updated": null
     },
     {
         "id": 179,
@@ -1465,13 +1639,15 @@
         ],
         "phone": "617-416-1064",
         "website": "https://latinosunidosma.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Immigration",
         "desc_en": "Latinos Unidos en Massachusetts,(LUMA) has been contributing to the development of our Latin American community, helping to determine its individual and collective future. We promote self-determination through basic services with immigration issues and civic participation. Latina/o, Latinx/e, Hispanic, or Afro-Latino ; Multi-racial, multi-ethnic, bi-racial, or mixed",
         "desc_es": "Latinos Unidos en Massachusetts, (LUMA) ha estado contribuyendo al desarrollo de nuestra comunidad latinoamericana, ayudando a determinar su futuro individual y colectivo. Promovemos la autodeterminación a través de servicios básicos con temas migratorios y participación cívica. Latina/o, Latinx/e, Hispano o Afro-Latino; Multirracial, multiétnica, birracial o mixta",
         "desc_pt": "Latinos Unidos en Massachusetts,(LUMA) tem contribuído para o desenvolvimento de nossa comunidade latino-americana, ajudando a determinar seu futuro individual e coletivo. Promovemos a autodeterminação através de serviços básicos com questões de imigração e participação cívica. Latina/o, Latinx/e, Hispânica ou Afro-Latina; Multirracial, multiétnico, birracial ou misto",
         "desc_zh": "马萨诸塞州拉丁美洲大学 (LUMA) 一直致力于拉丁美洲社区的发展，帮助确定其个人和集体的未来。我们通过涉及移民问题和公民参与的基本服务来促进自决。 Latina/o、Latinx/e、西班牙裔或非裔拉丁裔；多种族、多民族、双种族或混血",
         "desc_ht": "Latinos Unidos en Massachusetts,(LUMA) te kontribye nan devlopman kominote Amerik Latin nan, ede detèmine avni endividyèl ak kolektif li. Nou ankouraje otodetèminasyon atravè sèvis debaz ak pwoblèm imigrasyon ak patisipasyon sivik. Latin/o, Latinx/e, Panyòl, oswa Afro-Latino ; Milti-rasyal, milti-etnik, bi-rasyal, oswa melanje",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 180,
@@ -1483,13 +1659,15 @@
         "email": "katendebara60@yahoo.com",
         "phone": "781-322-1011",
         "website": "https://www.r-i-m.net/",
+        "location": null,
+        "meeting_time": null,
         "category": "Immigration",
         "desc_en": "Helping the Asylum seekers to obtains their status",
         "desc_es": "Ayudar a los solicitantes de asilo a obtener su estatus",
         "desc_pt": "Ajudar os requerentes de asilo a obter o seu estatuto",
         "desc_zh": "帮助寻求庇护者获得身份",
         "desc_ht": "Ede moun k ap chèche azil yo jwenn estati yo",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 181,
@@ -1498,13 +1676,15 @@
         "email": "oschwarz@ifsi-usa.org",
         "phone": "617-322-1348",
         "website": "https://www.ifsi-usa.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Immigration",
         "desc_en": "IFSI-USA’s goal is to center the voice of immigrants and expedite their successful integration into the social and economic fabric of the United States with justice and dignity.",
         "desc_es": "El objetivo de IFSI-USA es centrar la voz de los inmigrantes y acelerar su integración exitosa al tejido social y económico de los Estados Unidos con justicia y dignidad.",
         "desc_pt": "O objectivo da IFSI-USA é centrar a voz dos imigrantes e acelerar a sua integração bem sucedida no tecido social e económico dos Estados Unidos com justiça e dignidade.",
         "desc_zh": "IFSI-USA 的目标是集中移民的声音，并加速他们以正义和尊严的方式成功融入美国的社会和经济结构。",
         "desc_ht": "Objektif IFSI-USA se santre vwa imigran yo epi akselere entegrasyon siksè yo nan twal sosyal ak ekonomik Etazini ak jistis ak diyite.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 182,
@@ -1516,13 +1696,15 @@
         ],
         "phone": null,
         "website": "https://candorful.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Job Training",
         "desc_en": "Job Interview Preparation for Veterans, Transitioning Military, and Military Spouses",
         "desc_es": "Preparación de entrevistas de trabajo para veteranos, militares en transición y cónyuges de militares",
         "desc_pt": "Preparação para entrevistas de emprego para veteranos, militares em transição e cônjuges de militares",
         "desc_zh": "退伍军人、转业军人和军人配偶的工作面试准备",
         "desc_ht": "Preparasyon pou Entèvyou Travay pou Veteran, Militè Tranzisyon, ak Konjwen Militè",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 183,
@@ -1534,13 +1716,15 @@
         "email": "ehart@tailoredforsuccess.org",
         "phone": "781-324-0499",
         "website": "https://www.tailoredforsuccess.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Job Training",
         "desc_en": "Job Search & Interview Preparation",
         "desc_es": "Búsqueda de empleo y preparación para entrevistas",
         "desc_pt": "Procura de emprego e preparação para entrevistas",
         "desc_zh": "求职和面试准备",
         "desc_ht": "Rechèch Travay ak Preparasyon Entèvyou",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 184,
@@ -1555,13 +1739,15 @@
         ],
         "phone": "781-322-0400",
         "website": "https://triangle-inc.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Job Training",
         "desc_en": "Triangle, Inc. offers innovative and comprehensive programs that provide greater opportunities for employment, empowerment, independence, and community inclusion for people with disabilities. Since our founding in 1971, our services have been adapted to meet the unique needs and ambitions of each individual we serve.",
         "desc_es": "Triangle, Inc. ofrece programas innovadores e integrales que brindan mayores oportunidades de empleo, empoderamiento, independencia e inclusión comunitaria para personas con discapacidades. Desde nuestra fundación en 1971, nuestros servicios se han adaptado para satisfacer las necesidades y ambiciones únicas de cada individuo a quien servimos.",
         "desc_pt": "oferece programas inovadores e abrangentes que proporcionam maiores oportunidades de emprego, capacitação, independência e inclusão comunitária para pessoas com deficiência. Desde a nossa fundação em 1971, nossos serviços foram adaptados para atender às necessidades e ambições exclusivas de cada indivíduo que atendemos.",
         "desc_zh": "Triangle, Inc. 提供创新且全面的计划，为残疾人提供更多就业、赋权、独立和社区融入的机会。自 1971 年成立以来，我们的服务一直在不断调整，以满足我们所服务的每个人的独特需求和抱负。",
         "desc_ht": "Triangle, Inc. ofri pwogram inovatè ak konplè ki bay pi gwo opòtinite pou travay, otonòm, endepandans, ak enklizyon nan kominote a pou moun ki gen andikap. Depi fondasyon nou an 1971, sèvis nou yo te adapte pou satisfè bezwen inik ak anbisyon chak moun n ap sèvi.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 185,
@@ -1570,13 +1756,15 @@
         "email": "pridemalden@gmail.com",
         "phone": null,
         "website": "https://www.maldenpride.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "LGBTQIA2S+",
         "desc_en": "The Malden Pride Coalition is a non-profit organization that seeks to engage with and support the LGBTQIA2S+ community in Malden, MA.  We are committed to upholding our queer and trans siblings through public events, educational outreach, and queer-to-queer aid. We are especially committed to uplifting trans and queer youth. We seek partnerships with organizations supporting these goals.  Our vision is to amplify and celebrate the vibrant queer community in Malden by ardently advocating for social change to improve the lives of LGBTQIA2S+ people and create affirming spaces.",
         "desc_es": "Malden Pride Coalition es una organización sin fines de lucro que busca involucrarse y apoyar a la comunidad LGBTQIA2S+ en Malden, MA.  Estamos comprometidos a defender a nuestros hermanos queer y trans a través de eventos públicos, extensión educativa y ayuda de queer a queer. Estamos especialmente comprometidos a animar a los jóvenes trans y queer. Buscamos asociaciones con organizaciones que apoyen estos objetivos.  Nuestra visión es amplificar y celebrar la vibrante comunidad queer en Malden abogando fervientemente por el cambio social para mejorar las vidas de las personas LGBTQIA2S+ y crear espacios afirmativos.",
         "desc_pt": "A Malden Pride Coalition é uma organização sem fins lucrativos que busca envolver e apoiar a comunidade LGBTQIA2S+ em Malden, MA.  Estamos comprometidos em apoiar nossos irmãos queer e trans por meio de eventos públicos, divulgação educacional e ajuda de queer para queer. Estamos especialmente comprometidos em edificar os jovens trans e queer. Buscamos parcerias com organizações que apoiam esses objetivos.  Nossa visão é ampliar e celebrar a vibrante comunidade queer em Malden, defendendo ardentemente a mudança social para melhorar a vida das pessoas LGBTQIA2S+ e criar espaços de afirmação.",
         "desc_zh": "马尔登骄傲联盟是一个非营利组织，致力于参与和支持马萨诸塞州马尔登的 LGBTQIA2S+ 社区。  我们致力于通过公共活动、教育推广和酷儿之间的援助来维护我们的酷儿和跨性别兄弟姐妹。我们特别致力于鼓舞跨性别和酷儿青年。我们寻求与支持这些目标的组织建立伙伴关系。  我们的愿景是通过热心倡导社会变革来扩大和庆祝马尔登充满活力的酷儿社区，以改善 LGBTQIA2S+ 人群的生活并创造肯定的空间。",
-        "desc_ht": "Malden Pride Coalition se yon òganizasyon san bi likratif ki ap chèche angaje ak sipòte kominote LGBTQIA2S+ nan Malden, MA.  Nou pran angajman pou nou soutni frè ak sè keer ak trans nou yo atravè evènman piblik, sansibilizasyon edikasyon, ak èd keer-to-queer. Nou sirtou nou angaze pour relye bann zenn trans ek bann zenn. Nou chèche patenarya ak òganizasyon ki sipòte objektif sa yo.  Vizyon nou an se pou anplifye ak selebre kominote k ap viv nan Malden lè nou defann ak tout kè yo chanjman sosyal pou amelyore lavi moun LGBTQIA2S+ epi kreye espas ki afime.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Malden Pride Coalition se yon òganizasyon san bi likratif ki ap chèche angaje ak sipòte kominote LGBTQIA2S+ nan Malden, MA.  Nou pran angajman pou nou kenbe frè ak sè keer ak trans nou yo atravè evènman piblik, sansibilizasyon edikasyon, ak èd keer-to-queer. Nou sirtou nou angaze pour relye bann zenn trans ek bann zenn. Nou chèche patenarya ak òganizasyon ki sipòte objektif sa yo.  Vizyon nou an se pou anplifye ak selebre kominote k ap viv nan Malden lè nou defann ak tout kè yo chanjman sosyal pou amelyore lavi moun LGBTQIA2S+ epi kreye espas ki afime.",
+        "last_updated": null
     },
     {
         "id": 186,
@@ -1588,13 +1776,15 @@
         ],
         "phone": "857-880-0940",
         "website": "https://www.julesandrementorfoundation.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Poverty",
         "desc_en": "We provide support and hope to those in helpless situations.",
         "desc_es": "Brindamos apoyo y esperanza a quienes se encuentran en situaciones de impotencia.",
         "desc_pt": "Oferecemos apoio e esperança àqueles que se encontram em situações desamparadas.",
         "desc_zh": "我们为那些处于无助境地的人提供支持和希望。",
         "desc_ht": "Nou bay sipò ak espwa pou moun ki nan sitiyasyon dekouraje yo.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 187,
@@ -1609,31 +1799,32 @@
         ],
         "phone": "401-835-0044",
         "website": "https://www.maldenbbpadvocates.com/",
+        "location": null,
+        "meeting_time": null,
         "category": "Public Safety",
         "desc_en": "We are committed to minimizing the challenges community members face when advocating for safer streets, particularly for pedestrians and other vulnerable road users. By providing support, we aim to make it easier for residents to push for meaningful improvements in street safety.\r\n\r\nWe are also advocates for equitable transit access and are dedicated to amplifying community concerns related to public transportation.",
         "desc_es": "Estamos comprometidos a minimizar los desafíos que enfrentan los miembros de la comunidad cuando abogan por calles más seguras, particularmente para los peatones y otros usuarios vulnerables de la vía. Al brindar apoyo, nuestro objetivo es facilitar que los residentes impulsen mejoras significativas en la seguridad vial.\r\n\r\nTambién somos defensores del acceso equitativo al transporte y nos dedicamos a amplificar las preocupaciones de la comunidad relacionadas con el transporte público.",
         "desc_pt": "Estamos empenhados em minimizar os desafios que os membros da comunidade enfrentam quando defendem ruas mais seguras, especialmente para os peões e outros utentes vulneráveis ​​da estrada. Ao fornecer apoio, pretendemos tornar mais fácil para os residentes pressionarem por melhorias significativas na segurança nas ruas.\r\n\r\nTambém defendemos o acesso equitativo ao transporte público e nos dedicamos a ampliar as preocupações da comunidade relacionadas ao transporte público.",
         "desc_zh": "我们致力于最大限度地减少社区成员在倡导更安全的街道时面临的挑战，特别是对于行人和其他弱势道路使用者而言。通过提供支持，我们的目标是让居民更容易推动街道安全的有意义的改善。\r\n\r\n我们还倡导公平的交通准入，并致力于扩大社区对公共交通的关注。",
-        "desc_ht": "Nou pran angajman pou minimize defi manm kominote yo rankontre lè y ap plede pou lari ki pi an sekirite, sitou pou pyeton ak lòt itilizatè wout vilnerab yo. Lè nou bay sipò, nou vize pou rann li pi fasil pou rezidan yo pouse pou amelyorasyon siyifikatif nan sekirite lari yo.\r\n\r\nNou se tou defansè pou aksè ekitab transpò piblik epi nou devwe pou ogmante enkyetid kominote a ki gen rapò ak transpò piblik.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Nou pran angajman pou minimize defi manm kominote yo fè fas lè y ap plede pou lari ki pi an sekirite, sitou pou pyeton yo ak lòt itilizatè wout vilnerab yo. Lè nou bay sipò, nou vize pou rann li pi fasil pou rezidan yo pouse pou amelyorasyon siyifikatif nan sekirite lari yo.\r\n\r\nNou se tou defansè pou aksè ekitab transpò piblik epi nou devwe pou ogmante enkyetid kominote a ki gen rapò ak transpò piblik.",
+        "last_updated": null
     },
     {
         "id": 188,
         "name": "ABCD Malden Fuel Assistance",
         "poc": null,
-        "email": [
-            "abcdconnect@bostonabcd.org",
-            "roxanne.redwilde@bostonabcd.org"
-        ],
+        "email": null,
         "phone": null,
         "website": "https://bostonabcd.org/heat",
+        "location": "2 Florence St 4th Floor, Malden, MA 02148",
+        "meeting_time": null,
         "category": "Utilities",
         "desc_en": "If you qualify for fuel assistance (HEAP), we help pay your winter heating bill by working directly with vendors, and you can take advantage of many other services that are absolutely free. The Fuel Assistance season begins on November 1st and ends on April 30th.",
-        "desc_es": "Si califica para asistencia de combustible (HEAP), le ayudamos a pagar su factura de calefacción en invierno trabajando directamente con los proveedores y puede aprovechar muchos otros servicios que son absolutamente gratuitos. La temporada de Asistencia de combustible comienza el 1 de noviembre y finaliza el 30 de abril.",
+        "desc_es": "Si califica para asistencia de combustible (HEAP), le ayudamos a pagar su factura de calefacción en invierno trabajando directamente con los proveedores, y puede aprovechar muchos otros servicios que son absolutamente gratuitos. La temporada de Asistencia de combustible comienza el 1 de noviembre y finaliza el 30 de abril.",
         "desc_pt": "Se você se qualificar para assistência de combustível (HEAP), ajudaremos a pagar sua conta de aquecimento no inverno trabalhando diretamente com os fornecedores, e você poderá aproveitar muitos outros serviços que são totalmente gratuitos. A temporada de Assistência ao Combustível começa em 1º de novembro e termina em 30 de abril.",
         "desc_zh": "如果您有资格获得燃料援助 (HEAP)，我们将通过直接与供应商合作来帮助您支付冬季取暖费用，并且您可以利用许多其他完全免费的服务。燃油援助季节从 11 月 1 日开始，到 4 月 30 日结束。",
-        "desc_ht": "Si w kalifye pou asistans gaz (HEAP), nou ede w peye bòdwo chofaj sezon fredi w lè w ap travay dirèkteman ak machann yo, epi w ka pwofite anpil lòt sèvis ki absoliman gratis. Sezon Asistans gaz la kòmanse 1ye novanm epi li fini 30 avril.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "Si w kalifye pou asistans gaz (HEAP), nou ede peye bòdwo chofaj sezon fredi w lè w ap travay dirèkteman ak machann yo, epi w ka pwofite anpil lòt sèvis ki absoliman gratis. Sezon Asistans gaz la kòmanse 1ye novanm epi li fini 30 avril.",
+        "last_updated": "2026-11-17"
     },
     {
         "id": 189,
@@ -1655,13 +1846,15 @@
         ],
         "phone": "781-322-3760",
         "website": "https://www.ywcamalden.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Women's Issues",
         "desc_en": "YWCA Malden is on a mission to eliminate racism, empower women, stand up for social justice, help families, and strengthen communities.  We are a part of one of the oldest and largest women’s organizations in the nation, serving over 2 million women, girls, and their families.",
         "desc_es": "YWCA Malden tiene la misión de eliminar el racismo, empoderar a las mujeres, defender la justicia social, ayudar a las familias y fortalecer las comunidades.  Somos parte de una de las organizaciones de mujeres más grandes y antiguas del país y prestamos servicios a más de 2 millones de mujeres, niñas y sus familias.",
         "desc_pt": "A YWCA Malden tem a missão de eliminar o racismo, empoderar as mulheres, defender a justiça social, ajudar as famílias e fortalecer as comunidades.  Fazemos parte de uma das maiores e mais antigas organizações de mulheres do país, servindo mais de 2 milhões de mulheres, meninas e suas famílias.",
         "desc_zh": "YWCA Malden 的使命是消除种族主义、赋予妇女权力、维护社会正义、帮助家庭和加强社区。  我们是美国历史最悠久、规模最大的妇女组织之一，为超过 200 万妇女、女孩及其家庭提供服务。",
         "desc_ht": "YWCA Malden se nan yon misyon pou elimine rasis, otorize fanm yo, defann jistis sosyal, ede fanmi yo, ak ranfòse kominote yo.  Nou fè pati youn nan pi ansyen ak pi gwo òganizasyon fanm nan nasyon an, k ap sèvi plis pase 2 milyon fanm, tifi, ak fanmi yo.",
-        "last_updated": "2026-11-14"
+        "last_updated": null
     },
     {
         "id": 190,
@@ -1673,13 +1866,15 @@
         "email": "American.2aw@gmail.com",
         "phone": "339-227-1121",
         "website": "https://americanassociationforarabwomen.org/",
+        "location": null,
+        "meeting_time": null,
         "category": "Women's Issues",
         "desc_en": "AAAW empowers Arab Women to be leaders in their families and communities in American society, through becoming knowledgeable on their rights, making informed decisions on issues, fostering networks and opportunities, sustaining an organized community, learning the necessary communication skills, and overcoming cultural and languages barriers. Arab women at the core of families strengthen our community.",
         "desc_es": "AAAW empodera a las mujeres árabes para que sean líderes en sus familias y comunidades en la sociedad estadounidense, adquiriendo conocimientos sobre sus derechos, tomando decisiones informadas sobre problemas, fomentando redes y oportunidades, manteniendo una comunidad organizada, aprendiendo las habilidades de comunicación necesarias y superando barreras culturales y lingüísticas. Las mujeres árabes en el centro de las familias fortalecen nuestra comunidad.",
         "desc_pt": "AAAW capacita as mulheres árabes a serem líderes nas suas famílias e comunidades na sociedade americana, através do conhecimento dos seus direitos, da tomada de decisões informadas sobre questões, da promoção de redes e oportunidades, da sustentação de uma comunidade organizada, da aprendizagem das competências de comunicação necessárias e da superação de barreiras culturais e linguísticas. As mulheres árabes no centro das famílias fortalecem a nossa comunidade.",
         "desc_zh": "阿拉伯妇女联合会通过了解自己的权利、就问题做出明智的决定、培育网络和机会、维持有组织的社区、学习必要的沟通技巧以及克服文化和语言障碍，使阿拉伯妇女成为美国社会家庭和社区的领导者。作为家庭核心的阿拉伯妇女加强了我们的社区。",
-        "desc_ht": "AAAW pèmèt Fanm Arab yo vin lidè nan fanmi yo ak kominote yo nan sosyete Ameriken an, atravè vin konesans sou dwa yo, pran desizyon enfòme sou pwoblèm, ankouraje rezo ak opòtinite, soutni yon kominote òganize, aprann ladrès kominikasyon ki nesesè yo, ak simonte baryè kiltirèl ak lang. Fanm Arab nan nwayo fanmi yo ranfòse kominote nou an.",
-        "last_updated": "2026-11-14"
+        "desc_ht": "AAAW bay Fanm Arab yo pouvwa pou yo vin lidè nan fanmi yo ak kominote yo nan sosyete Ameriken an, atravè vin gen konesans sou dwa yo, pran desizyon enfòme sou pwoblèm, ankouraje rezo ak opòtinite, soutni yon kominote òganize, aprann ladrès kominikasyon ki nesesè yo, ak simonte baryè kiltirèl ak lang. Fanm Arab nan nwayo fanmi yo ranfòse kominote nou an.",
+        "last_updated": null
     },
     {
         "id": 191,
@@ -1691,12 +1886,31 @@
         "email": "zontaclubofmalden@gmail.com",
         "phone": null,
         "website": "https://zontamalden.com",
+        "location": null,
+        "meeting_time": null,
         "category": "Women's Issues",
         "desc_en": "We believe in making the world a better place by empowering women.  We find joy in doing this in a supportive community of like-minded professionals from diverse countries and cultures.",
         "desc_es": "Creemos en hacer del mundo un lugar mejor empoderando a las mujeres.  Nos alegra hacer esto en una comunidad solidaria de profesionales con ideas afines de diversos países y culturas.",
         "desc_pt": "Acreditamos em tornar o mundo um lugar melhor através do empoderamento das mulheres.  Sentimos alegria em fazer isso em uma comunidade solidária de profissionais com ideias semelhantes, de diversos países e culturas.",
         "desc_zh": "我们相信通过赋予女性权力让世界变得更美好。  我们在一个由来自不同国家和文化、志同道合的专业人士组成的支持性社区中找到了快乐。",
         "desc_ht": "Nou kwè nan fè mond lan yon pi bon kote nan otorize fanm yo.  Nou jwenn lajwa nan fè sa nan yon kominote ki bay sipò nan pwofesyonèl ki gen menm lide ki soti nan divès peyi ak kilti.",
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-11-12"
+    },
+    {
+        "id": 192,
+        "name": "The Urban Biodiversity Alliance (TUBA!)",
+        "poc": null,
+        "email": "theurbanbiodiversityalliance@proton.me",
+        "phone": "781-658-4269",
+        "website": "www.theurbanbiodiversityalliance.org",
+        "location": null,
+        "meeting_time": null,
+        "category": "Environmental",
+        "desc_en": "TUBA! organizes and educates about biodiversity for more livable cities in Metro North Boston and beyond. We host discussions, native plant plantings for rare pollinators and wildlife, workshops, films and community actions around increasing biodiversity in our neighborhoods. Current programs includes BEE HERE NOW! a microhabitat pollinator steward network that began in Malden and Melrose and Bats in the City! an urban wildlife education series about bats hosted in Malden. TUBA is always open to new volunteers and accepts new board members for interview every January and March.",
+        "desc_es": "¡TUBA! organiza y educa sobre la biodiversidad para ciudades más habitables en Metro North Boston y más allá. Organizamos debates, plantaciones de plantas nativas para polinizadores raros y vida silvestre, talleres, películas y acciones comunitarias para aumentar la biodiversidad en nuestros vecindarios. Los programas actuales incluyen BEE AQUÍ AHORA! ¡una red de administradores de polinizadores de microhábitat que comenzó en Malden y Melrose y Bats in the City! una serie educativa sobre la vida silvestre urbana sobre murciélagos alojada en Malden. TUBA siempre está abierta a nuevos voluntarios y acepta nuevos miembros de la junta directiva para entrevistas cada enero y marzo.",
+        "desc_pt": "TUBA! organiza e educa sobre a biodiversidade para cidades mais habitáveis ​​na região metropolitana de North Boston e além. Organizamos discussões, plantações de plantas nativas para polinizadores raros e vida selvagem, oficinas, filmes e ações comunitárias em torno do aumento da biodiversidade em nossos bairros. Os programas atuais incluem ABELHA AQUI AGORA! uma rede de administradores de polinizadores de microhabitat que começou em Malden e Melrose e Bats in the City! uma série de educação sobre vida selvagem urbana sobre morcegos hospedada em Malden. A TUBA está sempre aberta a novos voluntários e aceita novos membros do conselho para entrevistas todo mês de janeiro e março.",
+        "desc_zh": "大号！为北波士顿及周边地区更宜居的城市组织和教育生物多样性。我们围绕增加社区生物多样性举办讨论、为稀有传粉媒介和野生动物种植本土植物、举办研讨会、电影和社区行动。目前的节目包括 BEE HERE NOW！一个始于马尔登、梅尔罗斯和城市蝙蝠的微生境授粉媒介管理网络！在马尔登举办的关于蝙蝠的城市野生动物教育系列。 TUBA 始终对新志愿者开放，并于每年一月和三月接受新董事会成员的面试。",
+        "desc_ht": "TUBA! òganize ak edike sou divèsite biyolojik pou plis vil ki ka viv nan Metro North Boston ak pi lwen. Nou òganize diskisyon, plante plant natif natal pou polinizatè ra ak bèt sovaj, atelye, fim ak aksyon kominotè pou ogmante divèsite biyolojik nan katye nou yo. Pwogram aktyèl yo gen ladan BEE HERE KOUNYE A! yon rezo jeran polinizatè microhabitat ki te kòmanse nan Malden ak Melrose ak Bats in the City! yon seri edikasyon bèt sovaj iben sou baton òganize nan Malden. TUBA toujou ouvè pou nouvo volontè epi li aksepte nouvo manm konsèy la pou entèvyou chak janvye ak mas.",
+        "last_updated": "2026-11-15"
     }
 ]

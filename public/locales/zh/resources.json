@@ -9,5 +9,10 @@
     "housing": "住房和公用事业稳定性",
     "legal": "法律援助与宣传",
     "health": "医疗保健和危机支持"
-  }
+  },
+  "update_banner": {
+  "heading": "您的机构是否为马萨诸塞州马尔登（Malden, MA）提供服务？",
+  "link_text": "联系 MCoCo",
+  "subtext_suffix": "以添加或更新您的信息。"
+}
 }

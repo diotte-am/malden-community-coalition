@@ -5,12 +5,12 @@ import translate from 'translate';
 // --- CONFIGURATION ---
 translate.engine = 'google'; 
 
-const EXCEL_FILE = 'MCoCo_db_141126.xlsx';
+const EXCEL_FILE = 'MCoCo_db_12012026.xlsx';
 const OUTPUT_JSON = 'organizations.json';
-const OUTPUT_EXCEL = 'clean_organizations.xlsx';
+const OUTPUT_EXCEL = 'clean_organizations_translated.xlsx';
 const START_ID = 101;
 const SOURCE_LANG = 'en';
-// Added 'ht' for Haitian Creole here:
+// [ Spanish, Portuguese, Simplified Chinese, Haitian Creole ]
 const TARGET_LANGS = ['es', 'pt', 'zh', 'ht'];
 // ---------------------
 
@@ -112,6 +112,8 @@ async function run() {
       email: emails.length > 1 ? emails : (emails[0] || null),
       phone: phones,
       website: (row['Website'] || '').trim() || null,
+      location: (row['Meeting Place'] || '').trim() || null,
+      meeting_time: (row['Meeting Time'] || '').trim() || null,
       category: categories.length > 1 ? categories : (categories[0] || null),
       desc_en: descEn,
     };
@@ -177,6 +179,8 @@ async function run() {
       'Email': Array.isArray(r.email) ? r.email.join(', ') : (r.email || ''),
       'Phone Number': Array.isArray(r.phone) ? r.phone.join(', ') : (r.phone || ''),
       'Website': r.website || '',
+      'Location': r.location || '',
+      'Meeting Time': r.meeting_time || '',
       'Category': Array.isArray(r.category) ? r.category.join(', ') : (r.category || ''),
       'What They Do (EN)': r.desc_en || '',
       'What They Do (ES)': r.desc_es || '',
