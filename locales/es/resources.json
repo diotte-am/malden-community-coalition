@@ -9,5 +9,10 @@
     "housing": "Estabilidad de vivienda y servicios públicos",
     "legal": "Asistencia legal y defensa",
     "health": "Asistencia sanitaria y crisis"
-  }
+  },
+  "update_banner": {
+  "heading": "¿Su organización presta servicios en Malden, MA?",
+  "link_text": "Comuníquese con MCoCo",
+  "subtext_suffix": "para agregar o actualizar su información."
+}
 }
