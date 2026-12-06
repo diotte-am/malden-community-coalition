@@ -1,25 +1,44 @@
 [
   {
     "id": "vid_001",
-    "youtubeId": "4xdU3FEy_cY",
+    "youtubeId": "oc6d0BGUQ2g",
     "category": "Archive",
-    "title": "Malden Community Conversation about Cottage Kitchens in Malden",
-    "desc_en": "Find out about the Future of Cottage Kitchens in Malden in this Malden Community Conversation!",
+    "title": "Malden Community Conversation with the Malden Warming Center",
+    "desc_en": "Find out how you can help the unhoused in Malden with this month's Community Conversation with the Malden Warming Center!  maldenwarmingcenter.org",
     "desc_es": "",
     "desc_pt": "",
     "desc_zh": "",
-    "upload_date_raw": "20261012",
-    "upload_date_display": "2026-10-12",
+    "upload_date_raw": "20261204",
+    "upload_date_display": "2026-12-04",
     "duration_seconds": 0,
     "duration_display": "0:00",
     "view_count": 0,
     "like_count": 0,
     "tags": [],
-    "video_url": "https://www.youtube.com/watch?v=4xdU3FEy_cY",
-    "thumbnail_maxres": "https://i.ytimg.com/vi/4xdU3FEy_cY/maxresdefault.jpg"
+    "video_url": "https://www.youtube.com/watch?v=oc6d0BGUQ2g",
+    "thumbnail_maxres": "https://i.ytimg.com/vi/oc6d0BGUQ2g/maxresdefault.jpg"
   },
   {
     "id": "vid_002",
+    "youtubeId": "n4W4Nws72k8",
+    "category": "Archive",
+    "title": "Malden Community Conversation About Cottage Kitchens In Malden",
+    "desc_en": "Find out about the Future of Cottage Kitchens in Malden in this Malden Community Conversation!",
+    "desc_es": "",
+    "desc_pt": "",
+    "desc_zh": "",
+    "upload_date_raw": "20261202",
+    "upload_date_display": "2026-12-02",
+    "duration_seconds": 0,
+    "duration_display": "0:00",
+    "view_count": 0,
+    "like_count": 0,
+    "tags": [],
+    "video_url": "https://www.youtube.com/watch?v=n4W4Nws72k8",
+    "thumbnail_maxres": "https://i.ytimg.com/vi/n4W4Nws72k8/maxresdefault.jpg"
+  },
+  {
+    "id": "vid_003",
     "youtubeId": "FHRqqwaJKk0",
     "category": "Archive",
     "title": "Malden Community Conversation with Onstage Dance Company",
@@ -38,7 +57,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/FHRqqwaJKk0/maxresdefault.jpg"
   },
   {
-    "id": "vid_003",
+    "id": "vid_004",
     "youtubeId": "2gKUYLtG4Ns",
     "category": "Archive",
     "title": "Malden Community Conversation with Reconnect Malden",
@@ -57,7 +76,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/2gKUYLtG4Ns/maxresdefault.jpg"
   },
   {
-    "id": "vid_004",
+    "id": "vid_005",
     "youtubeId": "v83Ld4XYIX8",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with Malden Grows and the Malden Community Garden",
@@ -83,7 +102,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/v83Ld4XYIX8/maxresdefault.jpg"
   },
   {
-    "id": "vid_005",
+    "id": "vid_006",
     "youtubeId": "qC0_5c17a80",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with Malden Juneteenth",
@@ -109,7 +128,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/qC0_5c17a80/hqdefault.jpg"
   },
   {
-    "id": "vid_006",
+    "id": "vid_007",
     "youtubeId": "ULyQSAz7AEw",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation w/ Friends of the Malden River and Mystic Valley Watershed Association",
@@ -137,7 +156,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/ULyQSAz7AEw/maxresdefault.jpg"
   },
   {
-    "id": "vid_007",
+    "id": "vid_008",
     "youtubeId": "rMAqHZrVg_E",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation - All About the Prop 2 1/2 Override with Councillor Carey McDonald",
@@ -163,7 +182,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/rMAqHZrVg_E/hqdefault.jpg"
   },
   {
-    "id": "vid_008",
+    "id": "vid_009",
     "youtubeId": "iB3IpuVQ1D0",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with Indivisible",
@@ -191,7 +210,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/iB3IpuVQ1D0/hqdefault.jpg"
   },
   {
-    "id": "vid_009",
+    "id": "vid_010",
     "youtubeId": "K7S8J9tf4cM",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with City Council President Amanda Linehan",
@@ -216,7 +235,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/K7S8J9tf4cM/maxresdefault.jpg"
   },
   {
-    "id": "vid_010",
+    "id": "vid_011",
     "youtubeId": "f6ley-XBNrw",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with Malden Safe Streets",
@@ -243,7 +262,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/f6ley-XBNrw/maxresdefault.jpg"
   },
   {
-    "id": "vid_011",
+    "id": "vid_012",
     "youtubeId": "pEnGtMc4tXE",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with the Able Youth Alliance",
@@ -269,7 +288,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/pEnGtMc4tXE/maxresdefault.jpg"
   },
   {
-    "id": "vid_012",
+    "id": "vid_013",
     "youtubeId": "s6WzQiV1YK8",
     "category": "Nonprofits & Activism",
     "title": "Community Conversation with Ethan Bagley",
@@ -293,7 +312,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/s6WzQiV1YK8/maxresdefault.jpg"
   },
   {
-    "id": "vid_013",
+    "id": "vid_014",
     "youtubeId": "1Sl1zFpORt4",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Safe Routes to School",
@@ -320,7 +339,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/1Sl1zFpORt4/maxresdefault.jpg"
   },
   {
-    "id": "vid_014",
+    "id": "vid_015",
     "youtubeId": "yiYIPYKvRIU",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Malden Warming Center",
@@ -347,7 +366,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/yiYIPYKvRIU/maxresdefault.jpg"
   },
   {
-    "id": "vid_015",
+    "id": "vid_016",
     "youtubeId": "uTbK3-_TLdc",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Malden Safe Streets",
@@ -378,7 +397,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/uTbK3-_TLdc/maxresdefault.jpg"
   },
   {
-    "id": "vid_016",
+    "id": "vid_017",
     "youtubeId": "RhIj6qE7rSc",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Alray Scholars Program",
@@ -406,7 +425,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/RhIj6qE7rSc/maxresdefault.jpg"
   },
   {
-    "id": "vid_017",
+    "id": "vid_018",
     "youtubeId": "2oKiKNzLBrI",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Blueprints of Love",
@@ -435,7 +454,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/2oKiKNzLBrI/maxresdefault.jpg"
   },
   {
-    "id": "vid_018",
+    "id": "vid_019",
     "youtubeId": "IwQYZ9cQYGY",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - The Bridge Recovery Center",
@@ -463,7 +482,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/IwQYZ9cQYGY/maxresdefault.jpg"
   },
   {
-    "id": "vid_019",
+    "id": "vid_020",
     "youtubeId": "zizW78Cauag",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Mass Senior Action Council",
@@ -490,7 +509,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/zizW78Cauag/maxresdefault.jpg"
   },
   {
-    "id": "vid_020",
+    "id": "vid_021",
     "youtubeId": "CgAaTRXURFQ",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Mystic River Watershed Association",
@@ -518,7 +537,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/CgAaTRXURFQ/maxresdefault.jpg"
   },
   {
-    "id": "vid_021",
+    "id": "vid_022",
     "youtubeId": "eekq9LC_AUA",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Friends of the Malden Public Library",
@@ -544,7 +563,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/eekq9LC_AUA/maxresdefault.jpg"
   },
   {
-    "id": "vid_022",
+    "id": "vid_023",
     "youtubeId": "0i03rocqUbI",
     "category": "Nonprofits & Activism",
     "title": "Good Trouble Lives On Rally - Malden, MA -  7/17/25",
@@ -569,7 +588,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/0i03rocqUbI/maxresdefault.jpg"
   },
   {
-    "id": "vid_023",
+    "id": "vid_024",
     "youtubeId": "vVFHK50cBcA",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Chinese Culture Connection",
@@ -595,7 +614,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/vVFHK50cBcA/maxresdefault.jpg"
   },
   {
-    "id": "vid_024",
+    "id": "vid_025",
     "youtubeId": "wUyPP0Ao9bM",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Bread of Life",
@@ -621,7 +640,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/wUyPP0Ao9bM/maxresdefault.jpg"
   },
   {
-    "id": "vid_025",
+    "id": "vid_026",
     "youtubeId": "pXdXHRiDb14",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Malden Grows",
@@ -648,7 +667,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/pXdXHRiDb14/maxresdefault.jpg"
   },
   {
-    "id": "vid_026",
+    "id": "vid_027",
     "youtubeId": "Yre0KVe6OiA",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - The Immigrant Learning Center",
@@ -675,7 +694,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/Yre0KVe6OiA/maxresdefault.jpg"
   },
   {
-    "id": "vid_027",
+    "id": "vid_028",
     "youtubeId": "AauQnwROU3A",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - OnStage Dance Company",
@@ -701,7 +720,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/AauQnwROU3A/maxresdefault.jpg"
   },
   {
-    "id": "vid_028",
+    "id": "vid_029",
     "youtubeId": "WEN6BBxQXk0",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with Malden Pride Coalition",
@@ -728,7 +747,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/WEN6BBxQXk0/maxresdefault.jpg"
   },
   {
-    "id": "vid_029",
+    "id": "vid_030",
     "youtubeId": "KlrTjaySXzY",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Volunteer Fair Sponsor Karen Colón Hayes",
@@ -754,7 +773,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/KlrTjaySXzY/maxresdefault.jpg"
   },
   {
-    "id": "vid_030",
+    "id": "vid_031",
     "youtubeId": "buLnxvC06Bs",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight Pride Coalition",
@@ -783,7 +802,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/buLnxvC06Bs/maxresdefault.jpg"
   },
   {
-    "id": "vid_031",
+    "id": "vid_032",
     "youtubeId": "yv_DJqfcjjU",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight Malden Juneteenth",
@@ -811,7 +830,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/yv_DJqfcjjU/maxresdefault.jpg"
   },
   {
-    "id": "vid_032",
+    "id": "vid_033",
     "youtubeId": "pSPo-2HvZaY",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Coalition Volunteer Fair Interviews",
@@ -839,7 +858,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/pSPo-2HvZaY/maxresdefault.jpg"
   },
   {
-    "id": "vid_033",
+    "id": "vid_034",
     "youtubeId": "TDVaLMAKoqE",
     "category": "Nonprofits & Activism",
     "title": "MCoCo 2025 Org Spotlight - Malden Porchfest",
@@ -868,7 +887,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/TDVaLMAKoqE/maxresdefault.jpg"
   },
   {
-    "id": "vid_034",
+    "id": "vid_035",
     "youtubeId": "UhQFbALpV7k",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Conversation with Tina LeGarde from UMA",
@@ -894,7 +913,7 @@
     "thumbnail_maxres": "https://i.ytimg.com/vi/UhQFbALpV7k/maxresdefault.jpg"
   },
   {
-    "id": "vid_035",
+    "id": "vid_036",
     "youtubeId": "9n7xNnW0Uzk",
     "category": "Nonprofits & Activism",
     "title": "Malden Community Coalition Conversation with Shaan Chatterjee",
